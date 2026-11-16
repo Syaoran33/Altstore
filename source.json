@@ -176,6 +176,15 @@
       "bundleIdentifier": "com.example.piliplus",
       "versions": [
         {
+          "version": "2.2.1",
+          "buildVersion": "5655",
+          "date": "2026-11-14",
+          "localizedDescription": "支持管理粉丝勋章\r\n支持进入直播间自动佩戴对应粉丝牌，默认关\r\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\r\n支持更新已缓存视频的合集信息\r\n支持缓存/更新视频字幕、分段信息、音量均衡信息\r\n支持桌面端推荐 #3463 by @liaolon\r\n直播画中画、媒体通知添加刷新、弹幕显示按钮\r\n直播支持上报心跳、观看直播增加亲密度 #2073\r\n楼中楼评论支持线程式显示、保存评论链 #3351 by @My-Responsitories\r\n\r\n修复 bug\r\n修复音视频音频焦点问题 #2702\r\n修复部分视频评论显示不全 #3504\r\n修复私信失效卡片显示 #3481 by @HChaZZY\r\n修复动态详情页刷新指示器 #3477 by @PYH0809\r\n修复 iOS 登录验证码验证 #3484 by @ngbyspy\r\n修复 iOS 直播全屏底部边距 #3499 by @freejool\r\n修复 #3553 by @Tobiichi-Origuchi\r\n修复乐播旧控制地址导致的投屏失败 #3507 by @TG-Twilight\r\n修复 niri 退出画中画导致鼠标操作异常 #3471 by @Tobiichi-Origuchi\r\n修复播放器音量超过 100% 后的削波失真 #3448 by @No-World co-by @My-Responsitories\n\nUpstream release: https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.1",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
+          "size": 25053075,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.2.0",
           "buildVersion": "5598",
           "date": "2026-11-03",
@@ -362,6 +371,15 @@
     {
       "bundleIdentifier": "com.github.lingyan000.fluxdo",
       "versions": [
+        {
+          "version": "0.2.30",
+          "buildVersion": "2026111316",
+          "date": "2026-11-13",
+          "localizedDescription": "这次更新带来了全新的主题画廊与自定义主题、应用广场，以及更完整的个人资料和论坛偏好设置。日常刷帖、打开网页、回应佬友和安装更新，也有了一批体验改进。\n\n### 🎨 把界面调成喜欢的样子\n\n- 外观设置新增主题画廊与实时预览，按动态取色、素雅、阅读和代码配色分组挑选。轻云、燕麦、纸张等主题各有风格，卡片、按钮、引用块和代码高亮也会随主题一起变化。\n- 可以基于现有主题创建自己的配色，分别调整浅色与深色外观、强调色、圆角，以及卡片、输入框等界面样式。编辑时可直接预览效果，还能查看文字对比度提示。\n- 喜欢的自定义主题可以复制为主题代码分享，也能从剪贴板导入他人的作品。圆角提供标准、适中、方正三档，强调色支持一键重置。\n- 自定义背景在话题卡片和正文区域的展示更完整，玻璃效果也会跟随主题配色与质感。\n\n### 🌸 字体与节日新装\n\n- 正文与代码字体可以分别选择，新增霞鹜文楷、霞鹜新晰黑、思源宋体和 Fira Code，也可跟随主题推荐或使用系统字体。\n- 字体改为按需下载，提供下载源选择。此前使用 MiSans 的用户，升级后会收到下载引导，可以转入后台下载，或先使用系统字体。\n- 传统节日期间会自动换上对应配色，配有节日问候和图案装饰。节日主题默认开启，可在外观设置中调整，也可仅关闭本次节日效果，节日结束后恢复原有主题。\n\n### 🧩 在应用广场发现工具与游戏\n\n- 新增应用广场，可以搜索佬友创作的小程序，按热度、评分等方式浏览，也能找到已收藏和最近使用的应用。首页继续下拉即可进入，也可从“我的”打开。\n- 帖子里的小程序可以直接打开，收起后继续阅读，再从底栏恢复。支持全屏和独立窗口，应用菜单中可收藏、评分、分享或打赏开发者。\n- 改进首次打开和再次进入时的加载流程，完善小屏卡片排版，并修复部分启动失败误报、滚动停顿和窗口关闭后重新出现的问题。\n\n### 👤 资料、偏好设置与用户组更完整\n\n- 重新整理个人资料页的布局、活动卡片和宽屏展示，改善连续滚动与下拉刷新。长按昵称或用户名即可复制，修改头像、状态及状态有效期也更方便。\n- 可以直接在应用内编辑论坛个人资料、背景图片、通知、邮件、话题跟踪和用户屏蔽等偏好，并同步到论坛账号。头像标识支持预览、选择和清除。\n- 新增用户组目录，支持搜索、筛选和排序。进入用户组后，可按账号权限查看成员、活动和分类权限，并进行加入、申请加入或退出操作。\n\n### 📖 刷帖时更容易接着读\n\n- 首页置顶话题集中分组，支持折叠和批量标记已读，让后续话题更容易找到。\n- 改善话题、楼中楼、聊天和 AI 对话在加载更多内容时的阅读位置保持，减少翻页或跳转后内容突然移位的问题。\n- 话题中补充慢速模式、定时关闭或删除、回复自动删除和待审核提示，并展示参与者、获赞、预计阅读时间及链接等统计信息。\n- 修复搜索无结果时一直显示加载占位、切换搜索后加载更多受影响的问题，也修复了部分红包图片缺失、链接中的图片无法点击和采纳解决方案误报失败。\n\n### 🌐 网页可以收起，稍后继续看\n\n- 内置浏览器支持输入地址或关键词搜索，并可切换搜索引擎。多个网页可以收起到底栏，通过概览切换，方便在帖子与网页之间来回查看。\n- 打开外链时，可以临时选择使用内置浏览器或系统浏览器。横屏和大字体下的确认弹窗也更容易操作。\n- 改善网页拖动收起、恢复与页面切换的动画，修复黑底、闪烁和底栏残留，并按网页声明适配屏幕安全区。\n\n### 💬 回应更生动，日常操作更顺手\n\n- 回应面板支持动态表情，使用 Noto 风格时，打开面板和选中回应都能看到动画。外观设置中还可选择跟随站点、Twemoji、Fluent 等表情风格。\n- 系统通知可展示发送者头像，Android 通知采用会话样式。聊天附件无法下载、手势返回被打断后页面无法点击等问题也已修复。\n- Cloudflare 验证会优先在后台处理，并根据需要显示进度提示或验证面板，减少自动请求带来的弹窗打扰。\n- 改善启动动画、弹出菜单与二级菜单的衔接，修复关闭大图时页面闪动，以及聊天、私信按钮被底栏遮挡的问题。\n\n### 📦 安装更新更方便\n\n- Windows 安装版和 macOS 新增应用内更新流程，发现新版本后可在应用中完成下载与安装。\n- Android 在系统允许的条件下支持免确认自更新，需要确认时会进入系统安装界面，减少手动查找安装包的步骤。\n\n<details>\n<summary>📋 完整更新明细(点击展开)</summary>\n\n## [0.2.30] - 2026-11-13\n\n\n### 🌟 新功能\n\n- 补全话题定时状态、统计与待审核信息展示 by @Lingyan000\n\n- 支持长按昵称和用户名复制账号 by @Lingyan000\n\n- 展示话题慢速模式与回复自动删除提示 by @Lingyan000\n\n- 玻璃材质跟随主题：色罩取主题中性色，主题决定自动档质感 by @Lingyan000\n\n- 完善原生用户组列表、详情与内容链接导航 by @Lingyan000\n\n- 自定义主题可调界面风格，导入主题代码时补全省略字段 by @Lingyan000\n\n- 新增浮起容器风格与轻云、燕麦主题，画廊按用途分组 by @Lingyan000\n\n- 内置浏览器按网页声明适配安全区 by @Lingyan000\n\n- 补齐用户资料数据与原生论坛偏好设置 by @Lingyan000\n\n- 添加节日图案装饰与调试预览 by @Lingyan000\n\n- 节日主题默认开启 by @Lingyan000\n\n- Integrate Sparkle and prepare package distribution CI by @Lingyan000\n\n- 主题新增界面风格层，重做简约并加入纸张纹理 by @Lingyan000\n\n- 实现 Windows 安装版应用内自更新 by @Lingyan000\n\n- 自定义主题：主题编辑器与主题代码导入导出 by @Lingyan000\n\n- 节日主题：传统节日期间自动换上节日配色 by @Lingyan000\n\n- 字体按需下载：MiSans 移出安装包，新增正文与等宽字体选择 by @Lingyan000\n\n- 首页置顶话题分组折叠与已读操作 by @Lingyan000\n\n- 圆角风格：主题形状 token 与标准 / 适中 / 方正三档 by @Lingyan000\n\n- 主题页重做：实时预览与主题画廊 by @Lingyan000\n\n- 内置固定配色主题 by @Lingyan000\n\n- 主题语义色：具名色相、代码高亮与代码块底色随主题变化 by @Lingyan000\n\n- 主题系统基建：主题描述模型与固定配色推导 by @Lingyan000\n\n- 接入深层主题弹层定位列表并保留阅读锚点 by @Lingyan000\n\n- 接入回复详情弹层定位列表 by @Lingyan000\n\n- 接入聊天定位列表并稳定双向分页和引用跳转 by @Lingyan000\n\n- 接入 AI 对话定位列表并稳定流式阅读位置 by @Lingyan000\n\n- 添加系统默认链接设置快捷入口 by @Lingyan000\n\n- 支持 Android 免确认自更新与安装确认回退 by @Lingyan000\n\n- 启动动画单一规格同源生成，原生启动屏播放描线并无缝交接 by @Lingyan000\n\n- 支持外链临时选择浏览器并修复弹层溢出 (#427) ([#427](https://github.com/lingyan000/fluxdo/pull/427)) by @wxk66\n\n- Boost 作者弹层支持引用并 @ 作者回复 (#425) by @wxk66\n\n- 完善公共开关、关联设置与空态面板动效 by @Lingyan000\n\n- 完善微应用原生体验与跨平台运行 by @Lingyan000\n\n- 完善内置浏览器搜索、多页收起与跟手转场 by @Lingyan000\n\n- 增强公共按钮组与菜单交互 by @Lingyan000\n\n- 回应动态表情在面板打开与选中落地时播放，支持切换表情风格 by @Lingyan000\n\n- 回应面板支持动态表情，全站 emoji 统一为 Noto 画风 by @Lingyan000\n\n- 启动页与原生启动屏无缝衔接，等待时展示阶段状态 by @Lingyan000\n\n- CF 过盾按打扰等级分级展示，自动触发的验证先后台静默 by @Lingyan000\n\n- 全局统一超椭圆连续圆角与玻璃轮廓 by @Lingyan000\n\n- Android 系统通知改为会话样式，头像显示在左侧 by @Lingyan000\n\n- 系统通知显示发送者头像 by @Lingyan000\n\n\n### 🐛 修复\n\n- 修复关闭大图时底下页面安全区闪烁 by @Lingyan000\n\n- 修复偏好设置标签解析异常与弹框重复嵌套 by @Lingyan000\n\n- 修复入口比菜单大时开合动画出现第二道边框 by @Lingyan000\n\n- 修复资料页刷新反馈并统一 M3E 进度样式 by @Lingyan000\n\n- 修复桌面小窗口用户卡片移出屏幕 by @Lingyan000\n\n- 修复帖子提示条图标与文字未对齐 by @Lingyan000\n\n\n\n…",
+          "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.30/fluxdo-unsigned.ipa",
+          "size": 41377170,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.2.29",
           "buildVersion": "2026102016",
@@ -595,6 +613,15 @@
       "bundleIdentifier": "com.minh-ton.Reynard",
       "versions": [
         {
+          "version": "0.21.0",
+          "buildVersion": "85a507c",
+          "date": "2026-11-10",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.20.1...0.21.0\r\n\r\n### New Features\r\n\r\n- Added preliminary support for Web MIDI, allowing websites to use your MIDI devices.\r\n- Webpages can now ask you to confirm before leaving, so you don't lose unsaved changes.\r\n- You can now long-press or right-click entries in the Bookmarks and History pages to copy, open in a new tab, edit, or delete them.\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [159.0.1](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_159_0_1_RELEASE) (released Nov 3, 2026).\n\nUpstream release: https://github.com/minh-ton/reynard-browser/releases/tag/0.21.0",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.21.0/Reynard.ipa",
+          "size": 111496704,
+          "minOSVersion": "13.0"
+        },
+        {
           "version": "0.20.1",
           "buildVersion": "219bc31",
           "date": "2026-11-05",
@@ -737,6 +764,15 @@
     {
       "bundleIdentifier": "com.kodjodevf.mangayomi",
       "versions": [
+        {
+          "version": "0.9.96",
+          "buildVersion": "129",
+          "date": "2026-11-14",
+          "localizedDescription": "## What's Changed\r\n* fix(appearance): bring back the app-wide Google Fonts picker by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1127\r\n* fix: make the genre chip's searches work, in the source and the library by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1129\r\n* fix(library) select between option by @Lukas-DS in https://github.com/kodjodevf/mangayomi/pull/1131\r\n* fix(js): send PUT, DELETE and PATCH from the extension client by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1132\r\n* fix(migrate): search a few sources at a time and open the dialog at once by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1141\r\n* fix(sync): persist since and lastSync in one awaited write by @sergwei in https://github.com/kodjodevf/mangayomi/pull/1146\r\n* fix(filters): skip malformed filter options instead of dropping the list by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1150\r\n* feat(library): reopen on the last category, and keep the last row clear of the floating bar by @itsyaba in https://github.com/kodjodevf/mangayomi/pull/1122\r\n* chore: move to Flutter 3.50 and material_ui by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1154\r\n* fix(mass-migration): give long titles and the migrate choice room on phones by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1153\r\n* fix(library): hide continue-reading button when caught up by @itsyaba in https://github.com/kodjodevf/mangayomi/pull/1155\r\n* feat(detail): long press the In library heart to edit categories by @itsyaba in https://github.com/kodjodevf/mangayomi/pull/1160\r\n* fix(chapters): show a swiped chapter as read at once by @itsyaba in https://github.com/kodjodevf/mangayomi/pull/1159\r\n* fix(downloads): queue order, pause/resume, and move to top/bottom by @itsyaba in https://github.com/kodjodevf/mangayomi/pull/1156\r\n* fix(reader): delete a read download once the reader closes by @itsyaba in https://github.com/kodjodevf/mangayomi/pull/1157\r\n* Sync between devices, and a standalone sync server by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1158\r\n* feat(library): option to hide the active filter chips by @itsyaba in https://github.com/kodjodevf/mangayomi/pull/1162\r\n\r\n## New Contributors\r\n* @sergwei made their first contribution in https://github.com/kodjodevf/mangayomi/pull/1146\r\n\r\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.9.95...v0.9.96\n\nUpstream release: https://github.com/kodjodevf/mangayomi/releases/tag/v0.9.96",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.9.96/Mangayomi-v0.9.96-ios.ipa",
+          "size": 117340839,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.95",
           "buildVersion": "128",
@@ -917,6 +953,15 @@
       "bundleIdentifier": "com.example.kazumi",
       "versions": [
         {
+          "version": "2.4.4",
+          "buildVersion": "20404",
+          "date": "2026-11-12",
+          "localizedDescription": "- 适配 flutter 3.50\n\nUpstream release: https://github.com/Predidit/Kazumi/releases/tag/2.4.4",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.4/Kazumi_ios_2.4.4_no_sign.ipa",
+          "size": 30341213,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.4.3",
           "buildVersion": "20403",
           "date": "2026-11-04",
@@ -1084,6 +1129,15 @@
       "bundleIdentifier": "opensource.pikapika",
       "versions": [
         {
+          "version": "1.8.26",
+          "buildVersion": "49",
+          "date": "2026-11-16",
+          "localizedDescription": "<!--\r\n\r\n- Method 1：[Buy a cup of cappuccino / 买一杯卡布奇诺 / カプチーノを一杯買う / 카푸치노 한 잔 사기 / Comprar una taza de capuchino / Acheter une tasse de cappuccino](https://github.com/niuhuan/crops/releases/tag/v.0.0.1)\r\n\r\n-->\r\n发电功能已经恢复,  订单有一小时到几天延迟, 修复了一下崩溃, 修复了一些BUG, 最近因为不可抗力一直在修复。\r\n[用爱发电](https://github.com/niuhuan/crops/releases/tag/v.0.0.1)\r\n\r\n若在软件里点了“网络加速”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author assumes no responsibility for any actions or consequences arising from your downloading, using, or distributing the source code or build artifacts of this project; any resulting legal disputes or liabilities shall be borne solely by you.\r\n\r\n作者不会在 GitHub 以外的任何渠道发布本软件的源代码或构建产物。本项目仅用于编程交流与学习之目的。请您遵守所在地适用的法律法规。对于您下载、使用、传播本项目源代码或构建产物所引发的任何行为与后果，作者不承担任何责任；由此产生的任何法律纠纷或责任均由您自行承担。\r\n\r\n作者は、GitHub 以外のいかなる手段でも本ソフトウェアのソースコードまたはビルド成果物を公開しません。本プロジェクトは、プログラミングに関する交流および学習目的のみに提供されます。居住地域で適用される法令を遵守してください。本プロジェクトのソースコードまたはビルド成果物のダウンロード、使用、配布等に起因する一切の行為および結果について、作者は責任を負いません。これにより生じたいかなる法的紛争または責任も、利用者ご自身が負担するものとします。\r\n\r\n작성자는 GitHub 이외의 어떠한 경로로도 본 소프트웨어의 소스 코드 및 빌드 산출물을 배포하지 않습니다. 본 프로젝트는 프로그래밍 교류 및 학습 목적에 한하여 제공됩니다. 거주 지역의 관련 법률 및 규정을 준수하시기 바랍니다. 본 프로젝트의 소스 코드 또는 빌드 산출물을 다운로드, 사용, 배포하는 행위로 인해 발생하는 모든 행위 및 결과에 대해 작성자는 어떠한 책임도 지지 않으며, 이로 인해 발생하는 모든 법적 분쟁 및 책임은 전적으로 사용자 본인에게 있습니다.\r\n\r\nEl autor no publicará el código fuente ni los artefactos de compilación de este software por ningún canal distinto de GitHub. Este proyecto se proporciona únicamente con fines de comunicación y aprendizaje de programación. Cumpla las leyes y normativas aplicables en su jurisdicción. El autor no asume responsabilidad alguna por las acciones o consecuencias derivadas de la descarga, uso o distribución del código fuente o de los artefactos de compilación de este proyecto; cualquier disputa o responsabilidad legal resultante será asumida exclusivamente por usted.\r\n\r\nL’auteur ne publiera pas le code source ni les artefacts de compilation de ce logiciel par un autre canal que GitHub. Ce projet est fourni uniquement à des fins d’échange et d’apprentissage en programmation. Veuillez respecter les lois et réglementations applicables dans votre juridiction. L’auteur décline toute responsabilité quant aux actes ou conséquences résultant du téléchargement, de l’utilisation ou de la diffusion du code source ou des artefacts de compilation de ce projet ; tout litige ou toute responsabilité juridique en découlant sera entièrement à votre charge.\r\n\r\n-----\r\n\r\npk://start\r\n\r\nPlease enter the above content into the application. / 请输入以上内容进入应用程序 / アプリケーションに入るには、上記の内容を入力してください。 / 애플리케이션에 들어가려면 위 내용을 입력하세요. / Para entrar en la aplicación, introduzca el contenido anterior. / Pour accéder à l’application, veuillez saisir le contenu ci-dessus.\r\n\r\n-----\r\n\r\nSupport & contribute / 支持和发电 / 支援と応援 / 지원 및 후원 / Apoyar y contribuir / Soutenir et contribuer\r\n\r\n- Method 2：PATREON\r\n  - SETP 1:  [Join / 入会 / 入会する / 가입 / Unirse / Adhérer](https://www.patreon.com/checkout/niuhuan?rid=9701586)\r\n  - STEP 2: [Link / 绑定 / 連携 / 연결 / Vincular / Lier](https://6ib4vimleel7ljjuf3o6ovevmi0hsekc.lambda-url.us-west-2.on.aws/gen_login_url?scheme=pikapika)\r\n  - TIPS: (There may be up to a 1-hour delay. If it shows that you haven't contributed, refresh after a while. After that, it will renew automatically.) If the app cannot be opened automatically, please find the entry at the very bottom of the lightning icon section inside the app. If you have any issues, please open an issue in time. / （可能有最多1小时延迟，如果显示没有发电过一会儿要刷一下，之后就是自动续期了）。若无法自动打开APP，请到软件内闪电图标最下方寻找入口。有问题及时提出issue。 / （最大で1時間程度の遅延が発生する場合があります。発電していないと表示される場合は、しばらくしてから更新してください。その後は自動更新になります。）自動的にアプリを開けない場合は、アプリ内の稲妻アイコ\n\n…",
+          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.26/pikapika-v1.8.26-ios_nosign-flutter_3.38.4.ipa",
+          "size": 19202143,
+          "minOSVersion": "13.0"
+        },
+        {
           "version": "1.8.23",
           "buildVersion": "47",
           "date": "2026-10-29",
@@ -1224,6 +1278,15 @@
       "bundleIdentifier": "com.readaware.app",
       "versions": [
         {
+          "version": "0.6.10",
+          "buildVersion": "0.6.10",
+          "date": "2026-11-12",
+          "localizedDescription": "## New\n\n- **E-ink mode.** A new switch in Settings → Theme stops all motion, shows the interface and book pages in high-contrast black on white, drops dimmed backdrops and shadows, and makes a swipe turn exactly one page when you lift your finger, so the screen redraws as little as possible. It is on by default on Android e-paper devices the app recognizes.\n- **Built-in bookmarks that sync.** Bookmarks are now part of your library instead of the Jumper plugin, so they sync to your other devices. They appear in the notes list under their chapter, next to your highlights and notes. Add one with \"Bookmark this page\" in the reader header or Cmd/Ctrl+D. The Agent can list, save, open, rename and delete them. Bookmarks you made in Jumper move over automatically the first time you launch this version.\n- **Search the whole book.** \"Search this book\" in the reader header finds chapters (by title, or by number such as \"Chapter 12\" or \"第十二章\"), printed page labels, bookmarks, your highlights and notes, and the book's text. Text hits are grouped under their chapter, and a chapter title is listed once instead of up to four times. The search reopens on your last query for each book. On desktop it opens as a popup under the button; on phones it rises as a sheet above the keyboard.\n- **A way back after a jump.** After you jump to a search hit, a note, a bookmark, a chapter, a link or a point on the progress bar, a \"Back to page N\" button takes you back to where you were reading. Alt+Left and Alt+Right step back and forward through your jump history, and the command palette has Back and Forward while a book is open.\n- **Foldable contents.** Multi-level tables of contents can be folded. By default only the branch that holds the current chapter is open, and the branches you open are remembered for each book.\n- **Phone sheets and a top toolbar option.** On phones, the contents, notes and search rise from the bottom as one tall sheet that you close by pulling it down, swiping it left or tapping beside it. Settings → Customize can move the phone toolbar to the top of the screen.\n\n## Improved\n\n- **Books open much faster.** EPUB, CBZ, MOBI and AZW3 files are read where they are stored instead of being copied whole into the reader first, and a page's images and fonts load in parallel while it lays out. Long chapters are laid out around where you are first, a chapter is laid out once instead of five or six times, and opening no longer waits on its own animations. The book you read last is kept ready in the background, so going back to it is immediate.\n- **Reduce motion stops everything.** The Reduce motion setting now stops every animation, transition and smooth scroll in the app and inside books, not just a few of them.\n- **Faster highlighting.** A new highlight appears at once, even in books with hundreds of marks.\n- **More reliable AI tool calls.** The AI runtime is upgraded to support newer models' request rules, reject malformed tool arguments instead of running half a call, and tolerate providers that send empty or unusual tool-call data.\n- **Jumper is retired.** Its go-to search, bookmarks and history shortcuts are now built into the reader, and your rebound history shortcuts carry over.\n\n## Fixed\n\n- **Footnotes open again.** Clicking a footnote marker opens its note in a popover again; since 0.6.0 it did nothing, in every book and on every platform. The popover now shows just the note, without a \"FOOTNOTE\" heading.\n- **Progress bar page numbers.** Hovering or dragging the progress bar names the page you will actually land on; it used to be one page off about half the time.\n- **Phone sheets no longer flash back.** Closing a phone sheet or the appearance drawer with a gesture no longer makes it spring back open before collapsing.\n\n**Full Changelog**: https://github.com/ahpxex/read-aware/compare/v0.6.9...v0.6.10\n\n\nUpstream release: https://github.com/ahpxex/read-aware/releases/tag/v0.6.10",
+          "downloadURL": "https://github.com/ahpxex/read-aware/releases/download/v0.6.10/ReadAware-v0.6.10-ios-arm64.ipa",
+          "size": 16482469,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.6.9",
           "buildVersion": "0.6.9",
           "date": "2026-10-28",
@@ -1355,6 +1418,15 @@
     {
       "bundleIdentifier": "com.lichaofan.dshmobile",
       "versions": [
+        {
+          "version": "1.8.2",
+          "buildVersion": "41",
+          "date": "2026-11-14",
+          "localizedDescription": "## 功能更新\r\n\r\n- 新增文件改动预览，输入框上方显示文件数和增删统计；支持切换文件、换行图标、绝对路径跳转完整预览，以及手机和平板布局。改动记录不可用时自动隐藏入口。\r\n- 新增设备连接器与能力状态页，可按授权让 Agent 使用手机的日历、提醒、位置、照片与音乐等能力，并按平台提供系统闹钟等操作。\r\n- 新增地图与音乐卡片，地图支持选择已安装的地图应用打开路线，保留网页地图入口。\r\n- 适配 DSH 0.2.2-rc.3 的智能体团队，支持在会话菜单启用团队协作，改善多层子代理目录、任务负责人定位及任务筛选。\r\n- 用户消息支持 Markdown 渲染，优化数学公式、代码、表格及长文本的排版和文字选择，并增加对话时间分隔。\r\n- 改善 Android 后台常驻与电池限制提示，修复 iOS 录音启动异常处理，优化连接及会话交互的稳定性。\r\n- 修复文件预览关闭时误报加载失败、菜单弹出位置偏移、Android 底部面板贴顶及平板会话列表留白问题，统一双端预览样式。\r\n\r\n## 必需插件\r\n\r\n- 必须安装 [dsh-plugin-mobile-gateway](https://github.com/Clarklevis1995/dsh-plugin-mobile-gateway) `v0.12.1` 或更高版本。\r\n- 安装或升级后，需要完整退出并重新启动 `dsh web`。\r\n\r\n```bash\r\ndsh plugin --profile web add dsh-plugin-mobile-gateway@latest\r\n```\r\n\n\nUpstream release: https://github.com/Clarklevis1995/dsh-mobile/releases/tag/v1.8.2",
+          "downloadURL": "https://github.com/Clarklevis1995/dsh-mobile/releases/download/v1.8.2/DshMobile-ios-v1.8.2-unsigned.ipa",
+          "size": 38302118,
+          "minOSVersion": "16.1"
+        },
         {
           "version": "1.8.0",
           "buildVersion": "39",
