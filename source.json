@@ -372,6 +372,15 @@
       "bundleIdentifier": "com.github.lingyan000.fluxdo",
       "versions": [
         {
+          "version": "0.2.31",
+          "buildVersion": "2026112011",
+          "date": "2026-11-20",
+          "localizedDescription": "这次更新重做了话题页底栏，选楼、看时间线和回复都能在底栏完成。通知可以按分类浏览，原来的追觅换成了关注动态，私信和帖子回复的展示也做了调整。网络连接方面，新连接更快，修复了部分 Android 设备提示证书错误的问题。\n\n### 🧭 全新话题底栏\n\n- 在底栏上横向拖动即可选楼，松手后跳转。拖动时手指往上移，可以从按比例选楼切换到附近楼层或逐楼选择。停下时会显示目标楼层的日期和内容摘要。\n- 底栏右侧显示当前楼层和日期，顶边用已读、未读两种颜色的分界标出阅读进度。手机上底栏贴在屏幕底部，宽屏时是悬浮卡片；离开顶部后，回到顶部按钮跟着底栏出现。\n- 点楼层数打开时间线。时间线标出话题的起止日期、当前位置和上次读到的位置，左侧显示所选楼层的作者和摘要；拖动时手指离轨道越远，选楼越精细。\n- 屏幕足够宽时，帖子右侧常驻时间线、回复入口、筛选和自选的快捷操作，目录移到左侧并贴着正文；点目录跳转后，所选章节保持高亮。\n- 新增「底栏自动隐藏」开关：开启时向下阅读会收起底栏，向上滑重新出现。\n\n### ✍️ 在话题页直接回复\n\n- 点底栏的回复入口，快捷回复面板从入口处展开，可以插入表情和最近用过的表情，也能显示字数和最低字数要求，按 Ctrl/Cmd + Enter 发送。有未发送的草稿时，回复入口会显示草稿摘要。\n- 快捷回复可以展开为完整编辑器，已输入的内容会带过去，键盘不会收起。宽屏下，完整编辑器停靠在帖子列底部，可以调整高度或最小化。\n- 新增「回复方式」设置，可选自动、总是快捷回复或总是完整编辑器。自动模式下，如果开启了富文本编辑器，并且是引用回复或草稿中有块级格式，会直接打开完整编辑器。\n- 编辑页顶栏重新设计。编辑已有帖子时，关闭前会确认是否放弃修改；编辑器加载失败时也能正常退出。\n- 编辑器可以把选中内容标记为 AI 代码块、AI 引用或 AI 折叠详情。\n\n### 🧵 帖子回复与话题信息\n\n- 父帖改用卡片显示；展开的回复用竖线串起各条回复的头像，末端是收起按钮。\n- 话题统计改为一行常驻显示，点开参与者、获赞或链接，可以在底部弹层中查看完整列表，其中获赞列出获赞最多的回复。点浏览量可以查看近 30 天的每日浏览趋势。\n- 已解决话题的横幅直接显示答案内容，较长的答案只显示开头。\n- 话题标题、摘要、书签、搜索结果等位置的表情统一显示为图片，不再出现 :smile: 这样的原文。\n\n### 🔔 通知与关注动态\n\n- 通知页可以按回复、提及、获赞、回应、Boost、编辑、链接分类查看。「全部」可以筛选未读或已读，并按今天、昨天、本周和更早分组。每条通知先写谁做了什么，再显示你的原文。\n- 通知面板分为全部、回复、获赞、私信、书签提醒和其他，各分类显示未读数，「全部已读」只标记当前分类。同时修复了未读总数和已读状态不同步的问题。\n- 关注动态取代了追觅，显示你在论坛上关注的人发布的话题和回复。原追觅的点赞、回应、Boost 监控和后台提醒已经停止；旧名单保存在「我的关注」中，可以打开用户主页逐个重新关注。\n\n### ✉️ 私信\n\n- 私信末尾显示相关消息。在你参与的双人私信中，可以跳转查看与对方的所有私信。\n- 成员入口移到私信页头，支持搜索并一次邀请多个用户和群组，邀请失败的项会保留，方便重试。\n\n### ✨ 交互细节\n\n- 长按弹出的扇形菜单在屏幕任何位置都能完整展开，选中项高亮更明显，标签不再被手指挡住。\n- 长按图片时，预览从图片原位浮起；空间足够时改为侧边菜单，也支持鼠标右键打开。图片查看器会提前准备相邻的图片，修复了渐变闪烁和拖动后跳位的问题。\n- 用鼠标浏览帖子时，指向可放大的图片会显示放大镜光标，指向链接和按钮会显示手形。在触屏上可以双击选词、三击选段。\n- 开启「M3E 组件风格」后，下拉刷新从下拉到加载都使用同一个图形。应用内的动画也会遵循系统的「减少动态效果」设置。\n\n### ⚡ 连接与稳定性\n\n- Android 和 Windows 建立新连接更快，冷启动后的前几个请求也不用再重新建立连接。修复了部分 Android 设备提示证书错误、无法打开论坛的问题。\n- 完成 Cloudflare 验证后，会等验证结果同步完成再继续之前的请求，减少验证通过后请求仍然失败的情况。\n- 在 Android 上，内置浏览器的网页不再重复避让刘海和底部区域；工具栏收起、旋转屏幕或网页全屏时，页面边距也会随之调整。\n- 玻璃效果的折射现在所有平台都支持，滚动时玻璃背后的画面不再一格一格地跳。在 Android 上，展开小程序侧栏时不再卡顿。\n- 导出日志时，可以选择导出全部日志或只导出本次启动后的日志。\n\n<details>\n<summary>📋 完整更新明细(点击展开)</summary>\n\n## [0.2.31] - 2026-11-20\n\n\n### 🌟 新功能\n\n- 支持为引用、代码和折叠详情添加 AI 标识 by @Lingyan000\n\n- 在私信末尾展示相关消息 by @Lingyan000\n\n- 支持话题底栏分档选楼与渐变预览 by @Lingyan000\n\n- 打磨话题底栏：拖动定位手感与指示、快捷回复细节 by @Lingyan000\n\n- 快捷回复支持键盘内切换表情并提示最低字数 by @Lingyan000\n\n- 快捷回复支持发送快捷键 by @Lingyan000\n\n- 重做话题底栏：拖动定位、时间线、快捷回复与宽屏阅读栏 by @Lingyan000\n\n- 话题数据补充时间线日期、楼层摘要与回复权限 by @Lingyan000\n\n- 长按扇形菜单任何位置完整展示，展开与底盘同步 by @Lingyan000\n\n- 用关注动态替换追觅并完善迁移引导 by @Lingyan000\n\n- 通知支持分类与已读筛选，卡片改为动作者优先 by @Lingyan000\n\n- 栏目导航支持常驻文字形态与未读数 by @Lingyan000\n\n- 话题浏览量可点开查看近 30 天每日趋势 by @Lingyan000\n\n- 支持选择全部或本次启动的日志导出范围 by @Lingyan000\n\n\n### 🐛 修复\n\n- 优化编辑器关闭确认与草稿保护 by @Lingyan000\n\n- HTTP/2 请求优先级按 Chromium 链式依赖 by @Lingyan000\n\n- 修复滚动帖子时底栏进度线逐楼跳动 by @Lingyan000\n\n- 更新器单测跳过资源转换 by @Lingyan000\n\n- 修复动态页迁移提示间距和重复加载指示 by @Lingyan000\n\n- 修复图片查看器渐变闪烁与拖动回弹跳位 by @Lingyan000\n\n- 修复图片画廊页间距与旋转后的对齐 by @Lingyan000\n\n- 按帖子内容切换鼠标光标并修复触屏选词选段 by @Lingyan000\n\n- 修复聊天输入栏在打开菜单、收起键盘后下沉 by @Lingyan000\n\n- 修复桌面端聊天输入框底色偏上 by @Lingyan000\n\n- 话题进度拖动从当前楼层起步 by @Lingyan000\n\n- 快捷回复展开为完整编辑器时由面板截图接替，消除闪烁 by @Lingyan000\n\n- 修复全屏回复编辑器的退场动画与下拉关闭 by @Lingyan000\n\n- 修复快捷回复和 Boost 的键盘切换卡顿 by @Lingyan000\n\n- 修复首页 FAB 的主题配色与菜单动效 by @Lingyan000\n\n- 修复话题详情切回竖屏后回复栏下方的留白 by @Lingyan000\n\n- 补齐网络回归 CI 的 Linux 原生依赖 by @Lingyan000\n\n- 修复 Android profile 构建兼容性 by @Lingyan000\n\n- 让 just 使用项目固定的 Flutter SDK by @Lingyan000\n\n- 修复通知未读总数和全部已读后的状态同步 by @Lingyan000\n\n- 长回复区或长父帖从底部收起时不再越过其后的帖子 by @Lingyan000\n\n- 修复收起小程序广场后首页列表无法连续滑动 by @Lingyan000\n\n- 帖子内联展开状态改为跟随话题页实例，关闭页面后不再保留 by @Lingyan000\n\n- 长按菜单功能标签固定在扇形外侧 by @Lingyan000\n\n- 修复 Android 发布包卡在启动画面 by @Lingyan000\n\n- 修复旧 Android 插件编译 SDK 过低导致的发布构建失败 by @Lingyan000\n\n- 修复关闭内置 Kotlin 时插件漏编译 by @Lingyan000\n\n- 兼容 Gradle 9 下的 Cargokit 原生构建 by @Lingyan000\n\n- 修复 Android 无 OCSP 地址时误拒绝证书 by @Lingyan000\n\n- 解决方案横幅直接展示答案内容，长答案只渲染开头 by @Lingyan000\n\n- 表情输入组字不闪回短代码、补位不占宽 by @Lingyan000\n\n- 修复长帖脚注内容提取并同步脚注展示逻辑 by @Lingyan000\n\n- 修复关闭大图时重复切换系统栏导致聊天底栏抖动 by @Lingyan000\n\n- 修复聊天与私信 FAB 未避让底栏 by @Lingyan000\n\n\n…",
+          "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.31/fluxdo-unsigned.ipa",
+          "size": 42460860,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.2.30",
           "buildVersion": "2026111316",
           "date": "2026-11-13",
@@ -613,6 +622,15 @@
       "bundleIdentifier": "com.minh-ton.Reynard",
       "versions": [
         {
+          "version": "0.22.1",
+          "buildVersion": "2222a37",
+          "date": "2026-11-18",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.22.0...0.22.1\r\n\r\nThis is a minor release that fixes issues found in 0.22.0. For the complete list of changes, see the [0.22.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.22.0).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where WebRender would occasionally fall back to software rendering when opening a new tab or switching to an existing one.\n\nUpstream release: https://github.com/minh-ton/reynard-browser/releases/tag/0.22.1",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.22.1/Reynard.ipa",
+          "size": 113650739,
+          "minOSVersion": "13.0"
+        },
+        {
           "version": "0.21.0",
           "buildVersion": "85a507c",
           "date": "2026-11-10",
@@ -764,6 +782,15 @@
     {
       "bundleIdentifier": "com.kodjodevf.mangayomi",
       "versions": [
+        {
+          "version": "0.9.97",
+          "buildVersion": "130",
+          "date": "2026-11-20",
+          "localizedDescription": "## What's Changed\n* fix(sync): one row over a limit no longer stops every sync by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1168\n* fix(app): keep open pages when the lock screen comes and goes by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1172\n* fix(library): the extension filter offers every extension again by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1173\n* fix(linux): a failed Discord connection no longer crashes the app by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1175\n* fix(sync-server): `pair` opens pairing again by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1177\n* fix(desktop): the window no longer comes back fullscreen by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1178\n* fix(reader): the next page is ready before it is turned to by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1185\n* fix(linux): the reader no longer freezes the app opening under Wayland by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1186\n* perf: no blocking file access on the UI thread, and \"Reduce Motion\" support by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1189\n* feat: show which chapters are missing, and warn before skipping them by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1190\n* fix: pages no longer run under the system's navigation bar by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1191\n* fix: extensions of a removed repository no longer stay listed by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1192\n* l10n: translate the strings left untranslated by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1194\n\n\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.9.96...v0.9.97\n\nUpstream release: https://github.com/kodjodevf/mangayomi/releases/tag/v0.9.97",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.9.97/Mangayomi-v0.9.97-ios.ipa",
+          "size": 117415847,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.96",
           "buildVersion": "129",
@@ -953,6 +980,15 @@
       "bundleIdentifier": "com.example.kazumi",
       "versions": [
         {
+          "version": "2.4.6",
+          "buildVersion": "20406",
+          "date": "2026-11-22",
+          "localizedDescription": "- 修复 Bangumi 同步无法使用的问题\n\nUpstream release: https://github.com/Predidit/Kazumi/releases/tag/2.4.6",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.6/Kazumi_ios_2.4.6_no_sign.ipa",
+          "size": 30369553,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.4.4",
           "buildVersion": "20404",
           "date": "2026-11-12",
@@ -1129,6 +1165,15 @@
       "bundleIdentifier": "opensource.pikapika",
       "versions": [
         {
+          "version": "1.8.27",
+          "buildVersion": "50",
+          "date": "2026-11-18",
+          "localizedDescription": "<!--\r\n\r\n- Method 1：[Buy a cup of cappuccino / 买一杯卡布奇诺 / カプチーノを一杯買う / 카푸치노 한 잔 사기 / Comprar una taza de capuchino / Acheter une tasse de cappuccino](https://github.com/niuhuan/crops/releases/tag/v.0.0.1)\r\n\r\n-->\r\n发电功能已经恢复,  订单有一小时到几天延迟, 修复了一下崩溃, 修复了一些BUG, 最近因为不可抗力一直在修复。\r\n[用爱发电](https://github.com/niuhuan/crops/releases/tag/v.0.0.1) 限时活动, 填写推荐人, 双方多拿时长\r\n\r\n若在软件里点了“网络加速”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author assumes no responsibility for any actions or consequences arising from your downloading, using, or distributing the source code or build artifacts of this project; any resulting legal disputes or liabilities shall be borne solely by you.\r\n\r\n作者不会在 GitHub 以外的任何渠道发布本软件的源代码或构建产物。本项目仅用于编程交流与学习之目的。请您遵守所在地适用的法律法规。对于您下载、使用、传播本项目源代码或构建产物所引发的任何行为与后果，作者不承担任何责任；由此产生的任何法律纠纷或责任均由您自行承担。\r\n\r\n作者は、GitHub 以外のいかなる手段でも本ソフトウェアのソースコードまたはビルド成果物を公開しません。本プロジェクトは、プログラミングに関する交流および学習目的のみに提供されます。居住地域で適用される法令を遵守してください。本プロジェクトのソースコードまたはビルド成果物のダウンロード、使用、配布等に起因する一切の行為および結果について、作者は責任を負いません。これにより生じたいかなる法的紛争または責任も、利用者ご自身が負担するものとします。\r\n\r\n작성자는 GitHub 이외의 어떠한 경로로도 본 소프트웨어의 소스 코드 및 빌드 산출물을 배포하지 않습니다. 본 프로젝트는 프로그래밍 교류 및 학습 목적에 한하여 제공됩니다. 거주 지역의 관련 법률 및 규정을 준수하시기 바랍니다. 본 프로젝트의 소스 코드 또는 빌드 산출물을 다운로드, 사용, 배포하는 행위로 인해 발생하는 모든 행위 및 결과에 대해 작성자는 어떠한 책임도 지지 않으며, 이로 인해 발생하는 모든 법적 분쟁 및 책임은 전적으로 사용자 본인에게 있습니다.\r\n\r\nEl autor no publicará el código fuente ni los artefactos de compilación de este software por ningún canal distinto de GitHub. Este proyecto se proporciona únicamente con fines de comunicación y aprendizaje de programación. Cumpla las leyes y normativas aplicables en su jurisdicción. El autor no asume responsabilidad alguna por las acciones o consecuencias derivadas de la descarga, uso o distribución del código fuente o de los artefactos de compilación de este proyecto; cualquier disputa o responsabilidad legal resultante será asumida exclusivamente por usted.\r\n\r\nL’auteur ne publiera pas le code source ni les artefacts de compilation de ce logiciel par un autre canal que GitHub. Ce projet est fourni uniquement à des fins d’échange et d’apprentissage en programmation. Veuillez respecter les lois et réglementations applicables dans votre juridiction. L’auteur décline toute responsabilité quant aux actes ou conséquences résultant du téléchargement, de l’utilisation ou de la diffusion du code source ou des artefacts de compilation de ce projet ; tout litige ou toute responsabilité juridique en découlant sera entièrement à votre charge.\r\n\r\n-----\r\n\r\npk://start\r\n\r\nPlease enter the above content into the application. / 请输入以上内容进入应用程序 / アプリケーションに入るには、上記の内容を入力してください。 / 애플리케이션에 들어가려면 위 내용을 입력하세요. / Para entrar en la aplicación, introduzca el contenido anterior. / Pour accéder à l’application, veuillez saisir le contenu ci-dessus.\r\n\r\n-----\r\n\r\nSupport & contribute / 支持和发电 / 支援と応援 / 지원 및 후원 / Apoyar y contribuir / Soutenir et contribuer\r\n\r\n- Method 2：PATREON\r\n  - SETP 1:  [Join / 入会 / 入会する / 가입 / Unirse / Adhérer](https://www.patreon.com/checkout/niuhuan?rid=9701586)\r\n  - STEP 2: [Link / 绑定 / 連携 / 연결 / Vincular / Lier](https://6ib4vimleel7ljjuf3o6ovevmi0hsekc.lambda-url.us-west-2.on.aws/gen_login_url?scheme=pikapika)\r\n  - TIPS: (There may be up to a 1-hour delay. If it shows that you haven't contributed, refresh after a while. After that, it will renew automatically.) If the app cannot be opened automatically, please find the entry at the very bottom of the lightning icon section inside the app. If you have any issues, please open an issue in time. / （可能有最多1小时延迟，如果显示没有发电过一会儿要刷一下，之后就是自动续期了）。若无法自动打开APP，请到软件内闪电图标最下方寻找入口。有问题及时提出issue。 / （最大で1時間程度の遅延が発生する場合があります。発電していないと表示される場合は、しばらくしてから更新してください。その後は自動更新になります。）自動的にアプ\n\n…",
+          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.27/pikapika-v1.8.27-ios_nosign-flutter_3.38.4.ipa",
+          "size": 19229259,
+          "minOSVersion": "13.0"
+        },
+        {
           "version": "1.8.26",
           "buildVersion": "49",
           "date": "2026-11-16",
@@ -1278,6 +1323,15 @@
       "bundleIdentifier": "com.readaware.app",
       "versions": [
         {
+          "version": "0.6.12",
+          "buildVersion": "0.6.12",
+          "date": "2026-11-22",
+          "localizedDescription": "## New\n\n- **Smart selection.** When you select text by hand, the selection now snaps to the text before anything uses it. An edge that lands a character or two from a sentence or clause boundary moves onto it, cut words are completed, and a selection shaped like whole sentences takes its closing punctuation and quotes. In paged layouts, a selection that runs off the page continues to the end of its sentence. Short selections, phrases inside a sentence and quotations stay as you made them, and dragging the handles afterwards (on Android) is never undone. Highlight, note, copy, look up and Ask AI all use the snapped text. It is on by default; turn it off under Settings → Reading → Text Selection. In PDFs, a selection is only trimmed and has its cut words completed.\n\n## Improved\n\n- **A shorter About page.** Version and build share one row, community and help are one row of links (GitHub, Discord, website, email), and projection repair moves into Diagnostics. On iOS, where the App Store handles updates, there is no update check or channel.\n- **Phones list only what they can use.** On Android and iOS, Settings no longer lists Shortcuts (keyboard bindings; the volume keys are set under Reading), and Data & Sync no longer shows the desktop-only data location and context bundle controls.\n- **More useful diagnostics.** A diagnostics bundle now names the build, the device model and system version, the time zone, and the installed plugins with their versions. Log lines carry their UTC offset, a plugin failure names the plugin and where it broke, and errors include their full cause chain. Harmless ResizeObserver notices are no longer logged as uncaught errors, and logs hide credentials in URLs more thoroughly.\n- **Clearer model list timeout.** When loading a provider's model list times out, the picker now says it timed out instead of showing a generic network error.\n\n## Fixed\n\n- **Battery indicator and folder import on Android.** Release builds stripped the code behind the reader's battery item and the folder import, so the battery never showed and folder import never started. Both work again.\n- **Installing plugins on phones and tablets.** On Android both install buttons failed. Mobile now offers installing from a zip, which works like importing a book; installing from a folder stays on desktop.\n- **Plugins on older Android.** On Android 12 and earlier (including HarmonyOS 4), every plugin file operation failed with \"Permission denied\", which broke, for example, creating a theme in Image Background. Plugins now keep these files in the app's own cache.\n\n**Full Changelog**: https://github.com/ahpxex/read-aware/compare/v0.6.11...v0.6.12\n\n\nUpstream release: https://github.com/ahpxex/read-aware/releases/tag/v0.6.12",
+          "downloadURL": "https://github.com/ahpxex/read-aware/releases/download/v0.6.12/ReadAware-v0.6.12-ios-arm64.ipa",
+          "size": 16407434,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.6.10",
           "buildVersion": "0.6.10",
           "date": "2026-11-12",
@@ -1418,6 +1472,15 @@
     {
       "bundleIdentifier": "com.lichaofan.dshmobile",
       "versions": [
+        {
+          "version": "1.8.5",
+          "buildVersion": "44",
+          "date": "2026-11-22",
+          "localizedDescription": "## 功能更新\r\n\r\n- 新增 Bot 模式，集中查看 Chief、进行中的工作、完成记录和定时任务，支持 Bot 私聊与群聊。\r\n- 新增 Bot 管理与创建入口，可设置名称、头像、外观和模型；优化手机与平板的首页、搜索和聊天布局。\r\n- 会话输入框新增相机拍照入口，优化 Bot 图片、文件回复和流式消息的展示体验。\r\n- 优化主机连接方式的选择与记忆，重新配对时保留其他连接方式，改善多主机切换体验。\r\n- iOS 支持通过携带网关身份的会话链接打开对应主机的会话。\r\n- 改善双端主题背景、菜单、日期时间选择和定时任务面板，优化键盘避让、文字选择及大字号显示。\r\n\r\n## 必需插件\r\n\r\n- 必须安装 [dsh-plugin-mobile-gateway](https://github.com/Clarklevis1995/dsh-plugin-mobile-gateway) `v0.12.3` 或更高版本。\r\n- 安装或升级后，需要完整退出并重新启动 `dsh web`。\r\n\r\n```bash\r\ndsh plugin --profile web add dsh-plugin-mobile-gateway@0.12.3\r\n```\r\n\n\nUpstream release: https://github.com/Clarklevis1995/dsh-mobile/releases/tag/v1.8.5",
+          "downloadURL": "https://github.com/Clarklevis1995/dsh-mobile/releases/download/v1.8.5/DshMobile-ios-v1.8.5-unsigned.ipa",
+          "size": 39193586,
+          "minOSVersion": "16.1"
+        },
         {
           "version": "1.8.2",
           "buildVersion": "41",
