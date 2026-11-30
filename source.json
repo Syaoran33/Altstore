@@ -533,6 +533,15 @@
       "bundleIdentifier": "com.xycz.simple-live",
       "versions": [
         {
+          "version": "1.13.4",
+          "buildVersion": "11304",
+          "date": "2026-11-29",
+          "localizedDescription": "# Simple Live v1.13.4 更新速览\r\n\r\n更新日期：2026-11-29\r\n\r\n本版主题：IPTV跨源聚合与多线路播放、全量公开源扩容、自定义分区管理（社区贡献）、IPTV播放稳定性与加载速度优化、探活体系与频道排序优化、主页底栏与平台标签显隐自定义（社区贡献）、移动端安全区域适配、Android 快速切房稳定性、Windows 播放兼容性设置、平板横屏灰屏修复、抖音画质修复。\r\n\r\n追加更新：移动端IPTV无法全屏问题。\r\n\r\n## IPTV 功能全面升级\r\n> [!IMPORTANT]\r\n> \r\n> 注意，不接受IPTV源任何形式的关于不稳定的issue和Discussion，仅支持PR提交\r\n> 另外你可以自定义/自建你自己的IP源.\r\n\r\n- 移除原 12 个频道的精选源，接入 4 个社区稳定公开源，频道扩容至 400+，覆盖央视、卫视、体育、电影及全国各省市地方频道。\r\n- 自动拆分地方频道到对应省份分组，无需手动整理；多源多镜像自动容灾，5 秒超时自动切换，加载页显示完整进度提示。\r\n- 账号管理页新增源开关，支持自由启用/禁用预置源，状态持久化，强制保留至少 1 个启用源。\r\n- 修复横向选择条无法滑动问题，全平台支持手动滚动，选中项自动平滑居中，桌面端适配鼠标滚轮与拖动。\r\n- 完整保留源作者公告、赞助频道与官方提示，文档标注所有源作者、项目地址与版权声明；自动兼容系统代理。\r\n- 保留频道搜索、收藏、上下切台、配置备份等原有能力。\r\n- 修复双击全屏失效，桌面端仅顶部栏可拖动窗口，播放器手势正常；全链路展示频道所属源名称。\r\n- 央视频道、卫视频道固定置顶，打开即可看到核心央视频道；新增支持自定义命名的用户自建源，账号管理统一管理。\r\n- 跨启用源同名频道自动聚合，每个频道明确列出所有支持的具体源名称与线路数，彻底移除模糊源表述。\r\n- 播放器支持无缝线路切换，内置线路选择列表；完整对齐普通直播控件，包含音量调节、上下切台、完整手势与控制栏。\r\n- 账号管理页展示每个源全部镜像实际链接，支持一键复制；频道页新增手动刷新入口。\r\n- IPTV收藏支持远程同步，可完整还原到对应源的对应频道，支持覆盖/合并导入。\r\n\r\n## 自定义分区管理（社区贡献）\r\n\r\n- 分类页新增自定义分区：直播间链接、分享口令、分区网页链接或手动填写均可添加，抖音分区 ID 自动规范化。\r\n- 分类顶部聚合「自定义分区」分组，支持置顶、编辑、删除与 JSON 导入导出；直播间、子分区页可一键固定当前分区。\r\n- 接入配置包备份与 WebDAV 同步（「同步自定义分区」开关，默认开启）；无图标分区显示关键词绘制的默认图标。\r\n- TV 端分类页同步展示；修复抖音、斗鱼分区识别的接口兼容问题（PR #175，感谢 @unifan）。\r\n- 分区解析加固：抖音分区 ID 须为纯数字、B 站分区链接校验路径合法性，异常输入不再误识别。\r\n\r\n## IPTV 播放稳定性与加载速度\r\n\r\n- 修复 Windows 端 IPTV 频道页顶部出现灰色条块的问题（刷新按钮提示缺少响应式数据依赖导致页面异常）。\r\n- 播放失败或反复缓冲自动切换同频道下一条可用线路，全部线路不可用才提示；TV 端补齐缓冲自动重试。\r\n- 多源并行拉取，首次加载耗时降为最慢单源；频道数据本地缓存，冷启动秒开，源站全部不可达时沿用上次缓存不白屏。\r\n- 线路状态检测结果缓存并去重，进页不再大量重复探测；镜像源重复线路不再重复展示。\r\n- 音量增强开关对 IPTV 生效（最高 300%）；切台优先使用上次手动选择的线路源，线路弹窗显示红黄绿状态。\r\n- 播放器先开播后加载节目单（EPG），加载失败有明确提示；XMLTV 时间解析容错，坏节目不再拖垮整份节目单。\r\n- 修复分组排序比较器不自洽的问题，分组排序结果更稳定。\r\n\r\n## 主页底栏与平台标签显隐（社区贡献）\r\n\r\n- 「主页设置」每行新增显示开关，底栏入口与平台标签均可单独隐藏，排序与显隐即时生效，无需重启。\r\n- 「我的」固定可见，平台至少保留一个（隐藏最后一个时弹窗提示），异常配置自动恢复；隐藏仅作用于首页/分类/搜索，关注页不受影响。\r\n- 排序键跨版本兼容：降级回旧版本不再出现启动灰屏崩溃，降级期间在旧版本里调整过的顺序重新升级后自动保留（PR #176，感谢 @zhonglixun）。\r\n\r\n## 移动端显示适配\r\n\r\n- 修正可能截短 Pixel 等挖孔屏顶部安全区域的兼容处理，保留系统真实的状态栏、导航栏及横屏挖孔区域。\r\n- 设置 → 外观设置，新增顶部、底部额外留白，各 0–80dp，默认 0，支持一键恢复自动。\r\n- 调整只保存在本设备，不随备份或同步迁移；普通页面生效，全屏、画中画及小窗单独处理。\r\n- 修正窄屏手机看不到全屏按钮的问题，按宽度收纳播放器次要操作，保留全屏入口。\r\n- 直播间「更多」菜单支持滚动，修复 Windows 小窗口下末尾项目不可见的问题（discussion #170）。\r\n\r\n## 关注页筛选与操作\r\n\r\n- 关注列表下滚后显示「回到顶部」按钮，保留现有筛选面板与状态提示。\r\n- 标签/分组筛选面板改为随列表滚动的自适应头部，支持折叠并记忆；切换筛选后自动回到顶部（PR #173）。\r\n- 筛选条保留「仅显示开播」「进页自动刷新」一键关闭入口；面板默认展开，主动收起后记忆。\r\n\r\n## 直播间入口与菜单\r\n\r\n- 桌面竖屏保留悬浮「更多」入口，横屏展开侧栏时按钮内嵌到侧栏标题栏；弹层限高 85% 可滚动。\r\n- 播放器播放设置与紧凑操作改用 tune 图标，避免与「更多」图标混淆。\r\n\r\n## 平板横屏灰屏修复\r\n\r\n- 修复平板/大屏横屏（短边 ≥600dp）进入直播间整页灰屏的问题（issue #174）：布局响应式组件在 Android 上未订阅数据源导致构建中断，release 表现为灰色空白。\r\n- 1.13.3 正常，属本版播放器重构引入的回归；手机竖屏与桌面端不受影响。\r\n\r\n## 快速切房与播放兼容性\r\n\r\n- 修复 Windows 端窗口已最大化时进入直播间全屏出现空边、以及退出全屏后取消最大化回不到原窗口尺寸的问题；IPTV 播放页全屏行为与普通直播间对齐。\r\n- Android 优化旧播放器释放与新房间启动的交接，处理迟到请求、清理异常和字幕收尾，异常等待时给出重试提示。\r\n- Windows「硬件解码」与新增的「视频渲染加速」可分别调整；关闭硬解后真正使用软件解码，重新进入直播间后生效。\r\n- Windows GPU 偏好改为通用显卡说明，AMD、NVIDIA、Intel 均适用，修改偏好后需完全重启应用。\r\n- 播放信息和日志补充解码、渲染设置及播放器生命周期诊断。\r\n\r\n## 探活体系升级\r\n\r\n- 线路探活结果持久化：重启后红绿灯与线路排序直接暖启动，不再全部退回灰色「检测中」；存储容量4000条按最旧淘汰。\r\n- 差异化重验：绿/黄线路30分钟内不重复探测，红色失效线路10分钟即复核，探测资源集中在最需要的地方。\r\n- 探测并发从5提升到10，单轮500条线路的反馈时间减半。\r\n- 探活胶囊改为渲染时按最新探活实时排序（绿前黄中红后），修复线路排序在列表上不生效的显示问题；同源多线路序号按当前显示顺序分配。\r\n- 主App搜索框移入AppBar：点放大镜后标题变为搜索输入框，去掉占据整行的灰色搜索条。\r\n\r\n## IPTV 频道排序与交互优化\r\n\r\n- 频道列表排序算法升级：频道层级（央视/卫视/其他）→ 可用性（可用>未探测>全失败，可用数降序）→ CCTV编号 → 名称；探测结果到达时频道与线路两级动态重排，可用多的频道和线路实时靠前。\r\n- 手动刷新改为建议制：按钮始终可点，当日已刷新过时弹确认提示（提示今日更新时间与源站压力），坚持即刷新，不再置灰拦截。\r\n- 桌面端鼠标滚轮可直接横向滚动分组/来源/标签选择条；TV-Windows 同样生效。\r\n- 频道页头部选择区加底色与底部分隔线，滚动内容不再从选择条缝隙透出。\r\n- 收藏模式新增退出按钮；收藏匹配改为任意线路，线路重排后星标不再丢失、同频道不会重复收藏多条。\r\n- 线路选择弹窗展示完整地址，区分同源多条容灾线路。\r\n\r\n## IPTV 源扩容与选源刷新\r\n\r\n- 预置源扩容至 11 个（新增 fanmingming 咪咕/IPv6、hujingguang 实时、zhi35 聚合、hacks.tools 日更、xisohi 全量、iptv-org 国际源），镜像兜底链换为 ghfast.top。\r\n- 刷新可选部分源并记忆选择，未选中源沿用上次结果；聚合缓存按自然日失效，当日刷新后按钮置灰。\r\n- 频道页按分组/按来源双维度浏览；探活胶囊美化并显示可用线路数；线路列表标注延迟；起播自动寻优。\r\n- 自定义源添加三重校验（格式/查重/实拉测试），TV 端新增直播源管理页并修复首页 IPTV 入口。\r\n\r\n## 抖音画质修复\r\n\r\n- 游客态「假原画」自动隐藏：2026-11 改版后游客最高档（原画/蓝光）直链实为 720p 超清流改名，现按实际流标识识别并去虚标，画质列表按真实内容展示，全平台生效。\r\n- 配置抖音 Cookie 后取流携带登录态：真原画（or4 独立流）与「高清」档解锁\n\n…",
+          "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.4/ios_no_sign.ipa",
+          "size": 31996317,
+          "minOSVersion": "13.0"
+        },
+        {
           "version": "1.13.3",
           "buildVersion": "11303",
           "date": "2026-11-08",
@@ -621,6 +630,15 @@
     {
       "bundleIdentifier": "com.minh-ton.Reynard",
       "versions": [
+        {
+          "version": "0.23.3",
+          "buildVersion": "337bc70",
+          "date": "2026-11-29",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.23.1...0.23.3\r\n\r\nThis is a minor release that fixes issues found in 0.23.1. For the complete list of changes, see the [0.23.1 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.23.1).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where time labels would flicker in the native full screen video player while scrubbing.\r\n- Fixed an issue where certain video formats, such as AV1, VP8, VP9, 4:4:4, 12-bit, and WebM with transparency, would appear blank in the native full screen video player.\r\n- Fixed a crash on launch on iPadOS 26 and later.\r\n- Fixed a crash when closing tabs on some older iOS versions.\n\nUpstream release: https://github.com/minh-ton/reynard-browser/releases/tag/0.23.3",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.3/Reynard.ipa",
+          "size": 115468532,
+          "minOSVersion": "13.0"
+        },
         {
           "version": "0.22.1",
           "buildVersion": "2222a37",
@@ -980,6 +998,15 @@
       "bundleIdentifier": "com.example.kazumi",
       "versions": [
         {
+          "version": "2.4.7",
+          "buildVersion": "20407",
+          "date": "2026-11-26",
+          "localizedDescription": "- 修复 Linux 平台偶发的崩溃问题 (@Predidit)\r\n- 修复 windows 平台偶发的崩溃问题 (#2876) (@Predidit)\r\n- 修复部分规则来源下载只能下载到首个片段的问题 (#2886) (@wanxinlei1)\r\n- 修复桌面平台调整窗体大小时图片闪烁的问题 (@LiggMax)\r\n- 优化 windows/Linux 平台超分辨率性能 (@Predidit)\n\nUpstream release: https://github.com/Predidit/Kazumi/releases/tag/2.4.7",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.7/Kazumi_ios_2.4.7_no_sign.ipa",
+          "size": 30376353,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.4.6",
           "buildVersion": "20406",
           "date": "2026-11-22",
@@ -1113,6 +1140,15 @@
       "bundleIdentifier": "com.gopeed.gopeed",
       "versions": [
         {
+          "version": "2.0.0",
+          "buildVersion": "5",
+          "date": "2026-11-25",
+          "localizedDescription": "<table>\r\n  <tbody>\r\n    <tr>\r\n      <td rowspan=\"4\">🪟 Windows</td>\r\n      <td rowspan=\"2\"><code>EXE</code></td>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-windows-amd64.zip\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>arm64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-windows-arm64.zip\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td rowspan=\"2\"><code>Portable</code></td>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-windows-amd64-portable.zip\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>arm64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-windows-arm64-portable.zip\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td rowspan=\"3\">🍎 MacOS</td>\r\n      <td rowspan=\"3\"><code>DMG</code></td>\r\n      <td>universal</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-macos.dmg\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-macos-amd64.dmg\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>arm64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-macos-arm64.dmg\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td rowspan=\"6\">🐧 Linux</td>\r\n      <td><code>Flathub</code></td>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://flathub.org/apps/com.gopeed.Gopeed\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td><code>SNAP</code></td>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://snapcraft.io/gopeed\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td rowspan=\"2\"><code>DEB</code></td>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-linux-amd64.deb\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>arm64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-linux-arm64.deb\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td rowspan=\"2\"><code>AppImage</code></td>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-linux-amd64.AppImage\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>arm64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-linux-arm64.AppImage\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td rowspan=\"4\">🤖 Android</td>\r\n      <td rowspan=\"4\"><code>APK</code></td>\r\n      <td>universal</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-android.apk\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>armeabi-v7a</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-android-armeabi-v7a.apk\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>arm64-v8a</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-android-arm64-v8a.apk\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>x86_64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-android-x86_64.apk\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>📱 iOS</td>\r\n      <td><code>IPA</code></td>\r\n      <td>universal</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-ios.ipa\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>🐳 Docker</td>\r\n      <td>-</td>\r\n      <td>universal</td>\r\n      <td><a href=\"https://hub.docker.com/r/liwei2633/gopeed\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td rowspan=\"2\">💾 Qnap</td>\r\n      <td rowspan=\"2\"><code>QPKG</code></td>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=gopeed-v2.0.0-qnap-amd64.qpkg\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>arm64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=gopeed-v2.0.0-qnap-arm64.qpkg\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td rowspan=\"8\">🌐 Web</td>\r\n      <td rowspan=\"3\"><code>Windows</code></td>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=gopeed-web-v2.0.0-windows-amd64.zip\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>arm64</td>\r\n  \n\n…",
+          "downloadURL": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/Gopeed-v2.0.0-ios.ipa",
+          "size": 41142054,
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "1.9.3",
           "buildVersion": "1",
           "date": "2026-03-18",
@@ -1243,6 +1279,15 @@
     {
       "bundleIdentifier": "com.gstory.cinetry",
       "versions": [
+        {
+          "version": "0.8.5",
+          "buildVersion": "49",
+          "date": "2026-11-23",
+          "localizedDescription": "- 修复已知问题\r\n- 优化界面UI\r\n- 播放器支持画面填充设置\n\nUpstream release: https://github.com/gstory0404/Cinetry/releases/tag/0.8.5",
+          "downloadURL": "https://github.com/gstory0404/Cinetry/releases/download/0.8.5/Cinetry_0.8.5%2B49_ios.ipa",
+          "size": 35667102,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.8.4",
           "buildVersion": "48",
@@ -1472,6 +1517,15 @@
     {
       "bundleIdentifier": "com.lichaofan.dshmobile",
       "versions": [
+        {
+          "version": "1.8.6",
+          "buildVersion": "45",
+          "date": "2026-11-24",
+          "localizedDescription": "## 功能更新\r\n\r\n- 工作区会话新增置顶与取消置顶，置顶状态与主机同步，并在各工作区分组内优先显示。\r\n- Bot 首页新增可滚动的新建菜单，支持选择 Bot 打开对话或创建群聊；首位选中成员担任管理员，可填写首条消息。\r\n- 修复隐藏 Bot 后相关群聊消失的问题，查找 Bot 和选择群成员时仍可访问隐藏成员。\r\n- Android Bot 模式补齐页面进入和返回动效，支持逐层返回，并保留表单草稿与列表滚动位置。\r\n- iOS Bot 首页滚动时暂停背景动效，优化平板聊天气泡宽度。\r\n- 修复双端新建群聊、查找 Bot 页面点击空白处无法收起键盘的问题，调整新建按钮及已选成员计数样式。\r\n\r\n## 必需插件\r\n\r\n- 必须安装 [dsh-plugin-mobile-gateway](https://github.com/Clarklevis1995/dsh-plugin-mobile-gateway) `v0.12.4` 或更高版本。\r\n- 安装或升级后，需要完整退出并重新启动 `dsh web`。\r\n\r\n```bash\r\ndsh plugin --profile web add dsh-plugin-mobile-gateway@0.12.4\r\n```\r\n\n\nUpstream release: https://github.com/Clarklevis1995/dsh-mobile/releases/tag/1.8.6",
+          "downloadURL": "https://github.com/Clarklevis1995/dsh-mobile/releases/download/1.8.6/DshMobile-ios-v1.8.6-unsigned.ipa",
+          "size": 39277718,
+          "minOSVersion": "16.1"
+        },
         {
           "version": "1.8.5",
           "buildVersion": "44",
