@@ -34,6 +34,15 @@
       "bundleIdentifier": "app.aidoku.Aidoku",
       "versions": [
         {
+          "version": "0.9.1",
+          "buildVersion": "2",
+          "date": "2026-11-30",
+          "localizedDescription": "- Aidoku Year in Review 2026: check settings on December 1st!\r\n- More download options: download next unread 1, 5, or 10 chapters (@bcmeireles).\r\n- Improved source search: search installed sources by URL and alternate names.\r\n- Fixed webtoon reader incorrectly marking chapters as read.\r\n- Other small bug fixes and features: see [the website](https://aidoku.app/release-notes/) for a more complete list.\n\nUpstream release: https://github.com/Aidoku/Aidoku/releases/tag/v0.9.1",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+          "size": 15039389,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.9",
           "buildVersion": "4",
           "date": "2026-10-16",
@@ -372,6 +381,15 @@
       "bundleIdentifier": "com.github.lingyan000.fluxdo",
       "versions": [
         {
+          "version": "0.2.32",
+          "buildVersion": "2026120215",
+          "date": "2026-12-02",
+          "localizedDescription": "这次更新大幅增强了看图与翻译能力，图片里可以直接划选文字、覆盖译图和播放 Live 图，发图前也能自动隐私打码。同时带来本地收藏库与多端同步、元宇宙插件、首贴纯净阅读模式，以及表情包、内置浏览器和连接稳定性的全面改进。\n\n### 🖼️ 看图识字、译图与隐私打码\n\n- 打开图片即可离线识别文字，支持在原图上直接拖选或长按划选，也能查看全文并在「智能分段」「保留换行」「合并单段」间即时切换。macOS 和 iOS 默认使用系统自带识别，免下载模型、速度更快；其他平台按需下载离线识字模型，可在设置中切换。\n- 支持整图覆盖翻译，译文按原图背景与排版还原并可保存译图，一键对照原图。帖子和图片翻译新增微软（免费）、Google、哔哩哔哩与 AI 服务切换，速度也更快。\n- 发图前可一键扫描手机号、邮箱、身份证、银行卡、密钥、IP 和二维码等敏感信息，支持马赛克、模糊、纯色遮挡，也能点击文字行补充或手动框选。\n- 支持上传、预览并点击播放 Live 图（可切回静态图），看图时还能直接编辑并带回原楼层回复。桌面端图片查看器改为顶栏、画布与底栏缩略图条的三分区布局，补齐旋转、1:1 原尺寸、适配宽度和点击暗幕关闭，修复开合闪烁与切图手势。\n\n### 📖 纯净阅读、话题交互与编辑器\n\n- 长文主楼支持进入「纯净阅读」，去掉回复干扰，提供目录与预计阅读时间，并可独立调整字号、行距、字重、字体和纸张底色（默认、暖纸、护眼绿）。\n- 跳楼或点开引用后会浮现轻量返回入口，支持逐级回到原阅读位置，滚回原处或继续向下浏览时自动消退。引用卡片补齐跳楼和原帖展开。\n- 话题底栏右侧支持原地展开双排宫格面板，集中放置阅读开关、筛选、话题内搜索、浮窗和订阅设置。树形视图优化时间线连接、排序切换与触底自动加载，修复从平铺切换时内容不全和按钮重叠。\n- 重新整理编辑器底栏与工具面板，支持在工具栏搜索功能，移动端可把撤销和恢复固定在常驻工具栏并连续点击；预览态回归纯粹查看，修复富文本首行聚焦异常。\n- 减少首页、AI 分页和全屏返回的斜向滑动误触。统一正文分类与标签的行内样式，点正文 @ 提及可直接打开用户卡片，桌面端支持正文链接中键打开和右键菜单。\n\n### 🔖 本地收藏库与多端同步\n\n- 书签页分为「论坛书签」和「本地收藏」，支持左右横滑切换。本地收藏可从论坛书签一键导入，支持保存离线正文、多分类与多标签筛选及导出备份。\n- 本地收藏支持与 Notion 和 WebDAV 同步；收藏时自动同步 Notion 改为后台静默完成，不打断浏览。\n- 论坛书签和本地收藏都支持单条置顶与快捷排序（最新、最早、最近活跃、最近常看或按标题），增删即时响应，添加后改为顶部提示按需编辑。\n\n### 🧩 元宇宙与原生插件\n\n- 「我的」页面新增「元宇宙」入口，可在插件市场搜索并安装社区插件，按需添加到「我的服务」，将服务卡片整理排序到首页或通过链接直达。\n- 插件支持作者签名核验、独立权限开关、按账号隔离数据与存储，并可按计划自动更新；权限变化或更换来源时会提示确认。\n\n### 😄 表情包市场与自建收藏\n\n- 表情包市场卡片直接展示前 5 张预览，点进分组可网格浏览全部表情并一键添加或移除；支持拖动排序、按最近使用动态排序，并在「我的表情包」中集中管理。\n- 长按任意图片或表情即可「收藏为表情」并按自定义分类整理，也可直接上传本地图片（保留动图原文件）。\n- 统一表情与表情包面板的搜索入口，可在设置中调整插入大小（10%～100%），发送外站表情前可自动转存到论坛；缩略图按需加载小图，浏览更轻快。\n\n### 🌐 内置浏览器、下载与更新\n\n- 内置浏览器直接打开起始页并恢复上次会话，整合收藏与历史记录；移动端支持下拉搜索与底栏手势切页，桌面端新增窗口内标签栏、地址联想、键盘快捷键和关闭后撤销。\n- 「我的」页面新增独立的「下载」入口并显示进行中的任务数；应用重启后自动将中断任务标为失败，方便重试。\n- 「关于」页面新增「检查 Beta 更新」开关，可在应用内直接接收预发布版本更新。\n\n### ⚡ 验证体验、连接与界面打磨\n\n- 统一启动页、登录页与弹框中的人机验证体验，等待与人工操作间保留进度，修复启动页空白和 macOS 验证弹窗无法点击等问题。\n- 后台自动续期验证更快生效；遇到验证通过但请求仍被拦截时，可自动临时切换至兼容模式。新增「对齐主站传输协议」开关，部分代理环境下因通道不一致频繁弹盾时可一键缓解；切回前台时恢复连接和接收新消息也更稳定。\n- Android 上的 AVIF 图片改在后台解码，滑动更顺滑；SVG 图片复用加载结果，减少重复加载并修复动画时序与文字排版问题。\n- 全应用统一优化下拉列表、输入框与开关的样式和交互，并恢复「富可敌国」头衔的头像光晕。\n\n<details>\n<summary>📋 完整更新明细(点击展开)</summary>\n\n## [0.2.32] - 2026-12-02\n\n\n### 🌟 新功能\n\n- 增强 OCR 段落选区、译图精准擦除、模型并行拉取与标点转换 by @Lingyan000\n\n- 全面优化移动端富文本输入、模板往返、@ 提及与预览渲染体验 by @Lingyan000\n\n- 书签页支持置顶与多维快捷排序 (#423) by @Lingyan000\n\n- 完善浏览器起始页、页面切换和桌面交互 by @Lingyan000\n\n- 增加独立下载入口并修复中断任务状态 by @Lingyan000\n\n- 增加横向手势约束与分页架构守卫 by @Lingyan000\n\n- 优化编辑器底栏撤销操作、预览态展示与光标提示国际化 by @Lingyan000\n\n- 支持插件随包分发和验证 SVG 图标 by @Lingyan000\n\n- 增加本地收藏库和 Notion、WebDAV 同步 by @Lingyan000\n\n- 引入原生插件框架与首发接入能力 (#436) ([#436](https://github.com/lingyan000/fluxdo/pull/436)) by @Lingyan000\n\n- 支持 Live 图片上传、预览与分段缓存播放 by @Lingyan000\n\n- 接入 line2para 原生段落归并引擎、三种 OCR 排版模式与实况下滑同步 by @Lingyan000\n\n- 新增显式在途 GET 请求合并（Request Coalescing）与写屏障 by @Lingyan000\n\n- 升级 OCR 智能排版引擎与译图 Smart Merge by @Lingyan000\n\n- 接入 macOS / iOS 原生 Apple Vision OCR 并支持引擎切换 by @Lingyan000\n\n- 优化图片查看器开合动画并修复打开首帧黑洞闪烁 by @Lingyan000\n\n- Turnstile 后台续期现场新铸的 cf_clearance 立即替换在位值 by @Lingyan000\n\n- 新增主站协议对齐开关、无模板强制 HTTP/3 与通道错配提示 by @Lingyan000\n\n- 重构桌面端图片查看器为三分区工作台布局 by @Lingyan000\n\n- 新增 CF 验证无效时自动切换 WebView 兼容模式及关闭提示 by @Lingyan000\n\n- 升级图片查看器：原图实况选字、覆盖译图、直接划选开关与跨端交互优化 by @Lingyan000\n\n- 新增发图前自动隐私打码与交互式马赛克遮挡 by @Lingyan000\n\n- 图片查看器支持编辑后回复和识字翻译 by @Lingyan000\n\n- 接入按需下载的 PP-OCRv6 small 离线识字 by @Lingyan000\n\n- 翻译支持 Google、哔哩哔哩与 AI 服务切换 by @Lingyan000\n\n- 新增话题首贴纯净阅读模式 by @Lingyan000\n\n- 支持跳转后逐级返回阅读位置 by @Lingyan000\n\n- 话题底栏支持原地展开双排宫格面板 by @Lingyan000\n\n- 补齐帖子引用卡跳楼、原帖展开并优化紧凑排版样式 by @Lingyan000\n\n- 在启动页和通用弹框中呈现 Cloudflare 验证 by @Lingyan000\n\n- 支持 Beta 预发布并按核心版本复用 Release by @Lingyan000\n\n- 表情包外站转存、插入大小可调与面板搜索 by @Lingyan000\n\n- 收藏表情包：按分类收藏、管理与上传本地图片 by @Lingyan000\n\n- 表情面板长按菜单、表情包排序管理与动态排序 by @Lingyan000\n\n- 表情包市场改版：卡片预览条与分组预览页 by @Lingyan000\n\n\n### 🐛 修复\n\n- 更新渲染子模块以修复选区拖动与滚动冲突 by @Lingyan000\n\n- 修复慢拖控件时误触分页与返回 by @Lingyan000\n\n- 修复手动打码画框触发全屏返回 by @Lingyan000\n\n- 修复浏览器地址栏输入与搜索面板动效 by @Lingyan000\n\n- 修复 connect 统计卡片冷启动并发请求触发连续 CF 挑战 by @Lingyan000\n\n- 修复话题编辑器和回复弹框的安全区布局 by @Lingyan000\n\n- 修复屏幕帧率\n\n…",
+          "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.32/fluxdo-unsigned.ipa",
+          "size": 48777090,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.2.31",
           "buildVersion": "2026112011",
           "date": "2026-11-20",
@@ -630,6 +648,15 @@
     {
       "bundleIdentifier": "com.minh-ton.Reynard",
       "versions": [
+        {
+          "version": "0.24.3",
+          "buildVersion": "7c091b9",
+          "date": "2026-12-06",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.24.2...0.24.3\r\n\r\nThis is a minor release that fixes issues found in 0.24.2. For the complete list of changes, see the [0.24.2 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.24.2).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where background and Picture-in-Picture playback would stop when leaving the app or locking the screen on iOS 15 - 18.\n\nUpstream release: https://github.com/minh-ton/reynard-browser/releases/tag/0.24.3",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard.ipa",
+          "size": 115436079,
+          "minOSVersion": "13.0"
+        },
         {
           "version": "0.23.3",
           "buildVersion": "337bc70",
@@ -998,6 +1025,15 @@
       "bundleIdentifier": "com.example.kazumi",
       "versions": [
         {
+          "version": "2.4.8",
+          "buildVersion": "20408",
+          "date": "2026-12-06",
+          "localizedDescription": "- 新增 windows/Linux 平台计算着色器支持以加速超分辨率计算\r\n- 修复 windows 平台 msix 打包格式特定情况下的存储初始化问题\r\n- 修复 Linux 平台多屏输出下的缩放问题\n\nUpstream release: https://github.com/Predidit/Kazumi/releases/tag/2.4.8",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
+          "size": 30473508,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.4.7",
           "buildVersion": "20407",
           "date": "2026-11-26",
@@ -1201,6 +1237,15 @@
       "bundleIdentifier": "opensource.pikapika",
       "versions": [
         {
+          "version": "1.8.29",
+          "buildVersion": "52",
+          "date": "2026-12-07",
+          "localizedDescription": "<!--\r\n\r\n- Method 1：[Buy a cup of cappuccino / 买一杯卡布奇诺 / カプチーノを一杯買う / 카푸치노 한 잔 사기 / Comprar una taza de capuchino / Acheter une tasse de cappuccino](https://github.com/niuhuan/crops/releases/tag/v.0.0.1)\r\n\r\n-->\r\n\r\n如果进去是浏览器, 在当前页面找密码输入到地址栏回车\r\n\r\n更新内容: 增加了一些功能, 设置里找, 修复了patreon发电, 阅读器中的菜单变得丰富\r\n\r\n发电功能已经恢复,  订单有一小时到几天延迟 \r\n[用爱发电](https://github.com/niuhuan/crops/releases/tag/v.0.0.1) 限时活动, 填写推荐人, 双方多拿时长. \r\n\r\n若在软件里点了“网络加速”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\n\r\n\r\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author assumes no responsibility for any actions or consequences arising from your downloading, using, or distributing the source code or build artifacts of this project; any resulting legal disputes or liabilities shall be borne solely by you.\r\n\r\n作者不会在 GitHub 以外的任何渠道发布本软件的源代码或构建产物。本项目仅用于编程交流与学习之目的。请您遵守所在地适用的法律法规。对于您下载、使用、传播本项目源代码或构建产物所引发的任何行为与后果，作者不承担任何责任；由此产生的任何法律纠纷或责任均由您自行承担。\r\n\r\n作者は、GitHub 以外のいかなる手段でも本ソフトウェアのソースコードまたはビルド成果物を公開しません。本プロジェクトは、プログラミングに関する交流および学習目的のみに提供されます。居住地域で適用される法令を遵守してください。本プロジェクトのソースコードまたはビルド成果物のダウンロード、使用、配布等に起因する一切の行為および結果について、作者は責任を負いません。これにより生じたいかなる法的紛争または責任も、利用者ご自身が負担するものとします。\r\n\r\n작성자는 GitHub 이외의 어떠한 경로로도 본 소프트웨어의 소스 코드 및 빌드 산출물을 배포하지 않습니다. 본 프로젝트는 프로그래밍 교류 및 학습 목적에 한하여 제공됩니다. 거주 지역의 관련 법률 및 규정을 준수하시기 바랍니다. 본 프로젝트의 소스 코드 또는 빌드 산출물을 다운로드, 사용, 배포하는 행위로 인해 발생하는 모든 행위 및 결과에 대해 작성자는 어떠한 책임도 지지 않으며, 이로 인해 발생하는 모든 법적 분쟁 및 책임은 전적으로 사용자 본인에게 있습니다.\r\n\r\nEl autor no publicará el código fuente ni los artefactos de compilación de este software por ningún canal distinto de GitHub. Este proyecto se proporciona únicamente con fines de comunicación y aprendizaje de programación. Cumpla las leyes y normativas aplicables en su jurisdicción. El autor no asume responsabilidad alguna por las acciones o consecuencias derivadas de la descarga, uso o distribución del código fuente o de los artefactos de compilación de este proyecto; cualquier disputa o responsabilidad legal resultante será asumida exclusivamente por usted.\r\n\r\nL’auteur ne publiera pas le code source ni les artefacts de compilation de ce logiciel par un autre canal que GitHub. Ce projet est fourni uniquement à des fins d’échange et d’apprentissage en programmation. Veuillez respecter les lois et réglementations applicables dans votre juridiction. L’auteur décline toute responsabilité quant aux actes ou conséquences résultant du téléchargement, de l’utilisation ou de la diffusion du code source ou des artefacts de compilation de ce projet ; tout litige ou toute responsabilité juridique en découlant sera entièrement à votre charge.\r\n\r\n-----\r\n\r\npk://start\r\n\r\nPlease enter the above content into the application. / 请输入以上内容进入应用程序 / アプリケーションに入るには、上記の内容を入力してください。 / 애플리케이션에 들어가려면 위 내용을 입력하세요. / Para entrar en la aplicación, introduzca el contenido anterior. / Pour accéder à l’application, veuillez saisir le contenu ci-dessus.\r\n\r\n点击版本号7次注册\r\n\r\n-----\r\n\r\nSupport & contribute / 支持和发电 / 支援と応援 / 지원 및 후원 / Apoyar y contribuir / Soutenir et contribuer\r\n\r\n- Method 2：PATREON\r\n  - SETP 1:  [Join / 入会 / 入会する / 가입 / Unirse / Adhérer](https://www.patreon.com/checkout/niuhuan?rid=9701586)\r\n  - STEP 2: [Link / 绑定 / 連携 / 연결 / Vincular / Lier](https://6ib4vimleel7ljjuf3o6ovevmi0hsekc.lambda-url.us-west-2.on.aws/gen_login_url?scheme=pikapika)\r\n  - TIPS: (There may be up to a 1-hour delay. If it shows that you haven't contributed, refresh after a while. After that, it will renew automatically.) If the app cannot be opened automatically, please find the entry at the very bottom of the lightning icon section inside the app. If you have any issues, please open an issue in time. / （可能有最多1小时延迟，如果显示没有发电过一会儿要刷一下，之后就是自动续期了）。若无法自动打开APP，请到软件内闪电图标最下方寻找入口。有问题及时提出issue。 / （最大で1時間程度の遅延が\n\n…",
+          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.29/pikapika-v1.8.29-ios_nosign-flutter_3.38.4.ipa",
+          "size": 19291344,
+          "minOSVersion": "13.0"
+        },
+        {
           "version": "1.8.27",
           "buildVersion": "50",
           "date": "2026-11-18",
@@ -1279,6 +1324,15 @@
     {
       "bundleIdentifier": "com.gstory.cinetry",
       "versions": [
+        {
+          "version": "0.8.6",
+          "buildVersion": "50",
+          "date": "2026-12-02",
+          "localizedDescription": "- 新增播放中可直接切换内核，自动模式也会在播放失败时尝试其他兼容内核\r\n- 新增Subsonic 资源库支持浏览和播放歌单\r\n- 新增长按倍速支持单独设置\r\n- 优化资源库加载\r\n- 优化页面\r\n- 优化软件内存占用\r\n- 优化播放器内核\r\n- 修复已知问题\n\nUpstream release: https://github.com/gstory0404/Cinetry/releases/tag/0.8.6",
+          "downloadURL": "https://github.com/gstory0404/Cinetry/releases/download/0.8.6/Cinetry_0.8.6%2B50_ios.ipa",
+          "size": 36212550,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.8.5",
           "buildVersion": "49",
