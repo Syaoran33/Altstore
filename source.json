@@ -105,6 +105,15 @@
       "bundleIdentifier": "io.github.haukuen.venera",
       "versions": [
         {
+          "version": "1.17.2",
+          "buildVersion": "213",
+          "date": "2026-12-13",
+          "localizedDescription": "## What's Changed\n* fix(sync): fall back to PUT after WebDAV MOVE failures by @haukuen in https://github.com/haukuen/venera/pull/160\n* fix: restore window onto a usable display by @haukuen in https://github.com/haukuen/venera/pull/161\n* fix(reader): 修复返回详情页后阅读进度不更新 by @haukuen in https://github.com/haukuen/venera/pull/162\n* fix(download): 修复章节图片列表获取中断后重试只下载部分章节 by @haukuen in https://github.com/haukuen/venera/pull/164\n\n\n**Full Changelog**: https://github.com/haukuen/venera/compare/v1.17.1...v1.17.2\n\nUpstream release: https://github.com/haukuen/venera/releases/tag/v1.17.2",
+          "downloadURL": "https://github.com/haukuen/venera/releases/download/v1.17.2/venera-ios-1.17.2%2B213.ipa",
+          "size": 16342332,
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "1.17.1",
           "buildVersion": "212",
           "date": "2026-11-08",
@@ -346,6 +355,15 @@
       "bundleIdentifier": "thewonderofyou.Feather",
       "versions": [
         {
+          "version": "2.10.0",
+          "buildVersion": "2.10.0",
+          "date": "2026-12-09",
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added app update checker inside of library.\r\n* Added option to merge entitlements inside of signing options.\r\n* Added option to force disable Liquid Glass in signing options by @ssalggnikool  in #678\r\n* Added Korean localization by @seomin0610 in #674\r\n* Added an alert before initiating a download via URL scheme.\r\n* Added minimum iOS information within app details by @Am1nCmd in #721\r\n* Added MikeBuildsApps as a default source.\r\n* Fixed Mac Catalyst importing issues by @Nyasami in #763\r\n* Fixed crash when checking certificate revocation.\r\n* Removed unused settings bundle.\r\n\r\n## New Contributors\r\n* @seomin0610 made their first contribution in https://github.com/claration/Feather/pull/674\r\n\r\n**Full Changelog**: https://github.com/claration/Feather/compare/v2.9.0...v2.10.1\n\nUpstream release: https://github.com/claration/feather/releases/tag/v2.10.1",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "size": 14207944,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.9.0",
           "buildVersion": "1",
           "date": "2026-07-05",
@@ -380,6 +398,15 @@
     {
       "bundleIdentifier": "com.github.lingyan000.fluxdo",
       "versions": [
+        {
+          "version": "0.2.33",
+          "buildVersion": "2026121422",
+          "date": "2026-12-14",
+          "localizedDescription": "这次更新让长帖滚动和单手选楼更顺畅，修复了刷新话题漏楼、切换回复框丢字，以及部分设备闪退和视频无法播放的问题。\n\n### 📖 话题漏楼、长帖滚动与单手操作\n\n- 修复了打开、刷新话题或跳楼时漏掉新回复的问题。点同一话题的楼层链接会直接定位，不再重复打开页面。\n- 在长帖里往回翻，引用和代码不会自己收起，轮播图也能停在刚才那张。修复了动态签名闪烁、帖子上下跳动和图片下方出现大片空白的问题。\n- 修复了拖选文字经过图片时卡住、松手后选区消失和自动滚动超出本帖范围的问题。\n- 上下刷帖时更少误触翻页和返回，手动画框打码也不容易误退出。底栏横滑选楼时，松手落点更准。\n- Android 上慢拖列表、松手滑行更连贯。回看大表格、长代码和多图帖时更少卡顿。\n\n### ✍️ 回复草稿、键盘和表情面板\n\n- 修复了切换快捷回复和全屏回复时丢字、旧草稿覆盖新内容、误报草稿冲突的问题。\n- 修复了手机键盘和工具面板重叠、表情面板越变越矮，以及加分和问答评论框切回键盘时上下跳动的问题。\n- 富文本编辑器（实验性）修复了插入模板后分隔线丢失、无法切回富文本的问题。输入 @ 支持中文和带空格的昵称，输入 # 可查找分类与标签。\n- 有发帖权限时，点回复框顶部的「作为链接话题回复」，就能带着正文和原楼层链接另开话题。\n\n### 🛠️ 启动、闪退与更新\n\n- 修复了部分 Android 14 及以上设备打开内嵌网页时闪退，以及部分配备 AMD 显卡的 Windows 电脑加载图片时崩溃的问题。\n- 修复了部分 Android 设备上插件无法启动或卸载、微应用打不开的问题。重试更新无需重复下载已校验的安装包，确认页打不开时会尝试改用系统安装器。\n- 长时间看图、看视频和浏览网页时，内存占用有所降低。切换账号后，旧账号的书签同步和聊天状态也会及时清理。\n- 修复了刚启动就误报 CDK 授权过期的问题。领取前断网，恢复网络后可以重试。\n\n### 🌐 网络连接与加载\n\n- 修复了兼容模式下长时间停在启动页的问题。加载连续超时时，应用会尝试换一条连接重试。\n- 减少了启动时重复验证的情况。验证和浏览的出口 IP 不一致时，可按提示开启临时兼容模式。\n- 在「网络设置 → 高级 → IP 协议」中可选自动、IPv4 优先或 IPv6 优先。网络不支持 IPv6 时会更快转向 IPv4。\n\n### 🎬 视频播放与图片识字\n\n- 修复了 Android 启动后视频全部无法播放、画面盖住弹窗的问题。帖内 HDR 视频不易发灰，支持 HDR 的设备全屏播放时可显示更亮的高光。\n- 修复了部分外链视频无法播放的问题，也改善了 iOS 和 macOS 对外链音视频的兼容性。\n- 看图识字时连点同一行可选中整段，查看全文时可转换全角或半角标点。整图翻译可在「按段翻译」和「逐行翻译」之间切换。\n\n### 📊 全屏表格与阅读设置\n\n- 帖内表格可全屏搜索、排序、冻结首列，只看需要对比的列。手机上可切换到卡片视图，还能复制表格粘贴到 Excel。\n- 正文排版随阅读区域宽度调整，新增四款字体。「转场与手势」可调整或关闭页面动效，Android 还可单独设置侧滑返回的预览效果。\n\n### 🔖 书签撤销与「稍后阅读」入口\n\n- 在书签页误删论坛书签，4 秒内撤销可保留提醒。误删本地收藏，撤销时也会恢复离线正文。自动收藏时可一并保存首帖或所选回复。\n- 「稍后阅读」新增首页内嵌入口，点清单顶部的双箭头即可切换。也可以长按悬浮球，滑到卡片上松手继续阅读。\n\n<details>\n<summary>📋 完整更新明细(点击展开)</summary>\n\n## [0.2.33] - 2026-12-14\n\n\n### 🌟 新功能\n\n- 为网络请求与建连日志补充地址族诊断字段 by @Lingyan000\n\n- 优化稍后阅读卡片与长按选帖，支持首页内嵌入口 by @Lingyan000\n\n- 新增帖子表格全屏查看页及排序筛选、卡片视图与多格式导出 by @Lingyan000\n\n- 接入响应式帖子正文排版规范并扩展可选正文字体与垂直度量归一化 by @Lingyan000\n\n- 连接监控页展示请求远端 IP 与协议族标识，并覆盖失败与代理连接 by @Lingyan000\n\n- 新增内容展示样式设置，支持自定义表格外观与列宽方式 by @Lingyan000\n\n- 优化 IPv6 路由自动治理与事件驱动竞速，升级全局 IP 协议三态设置 by @Lingyan000\n\n- 实现动态 SVG 跨帖运行期内存复用并修复签名滚动闪烁与高度跳动 by @Lingyan000\n\n- 完善动态 SVG 与受控位图缓存策略、逐跳凭据校验及图像流生命周期 by @Lingyan000\n\n- 为复杂静态 SVG 接入 Rust resvg 原生光栅化核心 by @Lingyan000\n\n- 为苹果端音视频新增无 Range 服务端回环流式 206 兼容代理 by @Lingyan000\n\n- 升级代码块卡片界面、虚拟化直绘渲染并修复自动换行行号 by @Lingyan000\n\n- 抽离公共光学模糊过渡原语、接入首批原位切换场景并补充组件规范 by @Lingyan000\n\n- 优化编辑器源码与富文本切换动画及软键盘保活体验 by @Lingyan000\n\n- 完善富文本编辑器宿主拆分、交互手感与多端界面体验 by @Lingyan000\n\n- 补齐网络核心隧道断开、请求监控数据与双通道出口检测能力 by @Lingyan000\n\n- 优化富文本撰写器快捷补全、双端上下文工具栏、选区气泡条与原地源码接线 by @Lingyan000\n\n- 补齐 Android 视频 HDR 色调映射与全屏真 HDR 表面无缝升级 by @Lingyan000\n\n- 升级预测式返回、全跟手页面转场并新增转场与手势设置 by @Lingyan000\n\n- 书签删除支持撤销 by @Lingyan000\n\n- 支持在回复编辑器切换为链接话题回复并优化顶栏交互 by @Lingyan000\n\n- 增强 OCR 段落选区、译图精准擦除、模型并行拉取与标点转换 by @Lingyan000\n\n- 全面优化移动端富文本输入、模板往返、@ 提及与预览渲染体验 by @Lingyan000\n\n\n### 🐛 修复\n\n- 修复加分与问答评论弹层表情键盘切换塌底和抖动 by @Lingyan000\n\n- 修复同一帖内滚动时折叠等交互状态丢失的问题 by @Lingyan000\n\n- 修复旧版 WebView 无法启动微应用的问题 by @Lingyan000\n\n- 修复外链视频缺少来源信息导致播放失败的问题 by @Lingyan000\n\n- 修复长帖正文截断头像光晕的问题 by @Lingyan000\n\n- 默认启用 Android 列表慢拖平滑和中速衔接 by @Lingyan000\n\n- 修复插件自动更新测试在 Windows 清理临时目录时的文件占用 by @Lingyan000\n\n- 修复命令行工具测试临时项目缺少补丁脚本的问题 by @Lingyan000\n\n- 修复 Android WebView 全屏时 Flutter 浮层局部露出 by @Lingyan000\n\n- 修复快捷回复与全屏回复切换时正文和草稿不同步 by @Lingyan000\n\n- 修复 Flatpak 包补丁缺失、Windows unzip 缺失与插件工具前导脚本同步 by @Lingyan000\n\n- 修复 H3 探针随机 UDP 端口与同端口 TCP 绑定冲突 by @Lingyan000\n\n- 修复认证 Cookie 回写窗口、迟到写删自愈与未决重放边界 by @Lingyan000\n\n- 更新 fluxdo_render 子模块以修复段尾换行引发的图后大块空白 by @Lingyan000\n\n- 修复移动端编辑器键盘、表情面板与工具抽屉三态互斥及面板缩矮问题 by @Lingyan000\n\n- 修复跨账号状态、MessageBus、媒体缓存与 Skia 原生资源内存泄漏 by @Lingyan000\n\n- 修复 Android/Apple 原生通道、QJS 运行时与媒体转码内存泄漏及任务隔离 by @Lingyan000\n\n- 修复 Windows 与 Linux WebView 原生层资源、纹理及桥接内存泄漏 by @Lingyan000\n\n- 修复复用 HTTP/2 连接劣化卡死与超时重试按失败连接 ID 精准换连 by @Lingyan000\n\n- 修复帖子选区松手消失、图片托柄卡死与边缘滚动越界 by @Lingyan000\n\n- 修复话题详情页在 MessageBus 实时推送场景下漏楼问题 by @Lingyan000\n\n- 修复 Android 视频插件无 Binding 注册崩溃并补齐初始化错误落盘日志 by @Lingyan000\n\n- 优化网络核心路由记忆、TLS 票据清理与可重试读取超时恢复 by @Lingyan000\n\n- 修复 refreshPost 尾部重试丢失 updatedAt 导致重复拉取单帖 by @Lingyan000\n\n- 修复 CF 手动验证期间续期竞态并补齐短窗口复发兼容模式兜底 by @Lingyan000\n\n- 修复创建话题入场缩放转场导致富文本块把手\n\n…",
+          "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.33/fluxdo-unsigned.ipa",
+          "size": 52373657,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.2.32",
           "buildVersion": "2026120215",
@@ -648,6 +675,15 @@
     {
       "bundleIdentifier": "com.minh-ton.Reynard",
       "versions": [
+        {
+          "version": "0.25.0",
+          "buildVersion": "1b0bde3",
+          "date": "2026-12-13",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.24.3...0.25.0\r\n\r\n### New Features\r\n- You can now receive notifications from websites in active tabs.\r\n- You can now drag files from other apps, such as Files, and drop them onto webpages to upload them.\r\n\r\n### Bug Fixes & Improvements\r\n- Fixed an issue where the app would freeze when switching to another app on iOS 15 - 17.\r\n- Fixed an issue where tabs would occasionally disappear after closing the app on iPhone.\r\n- Fixed an issue where third-party keyboards would switch back to the system keyboard in text fields on iOS 13 and 14 (by @turboegg1145).\r\n- Fixed an issue where the browser would report incorrect or mismatched `navigator` values in desktop mode or from web workers.\r\n- Fixed an issue where the native fullscreen video player would appear when a website triggered fullscreen on a hidden `<video>` element.\r\n- Fixed an issue where the audio indicator in the address bar would not show tabs playing audio in the other browsing mode.\r\n- Clearing cookies and website data for a website now clears data for the whole site, including its subdomains.\r\n- Slightly improved the speed of JIT memory preparation on TXM-capable devices.\r\n- Reduced battery usage in the background when JIT is enabled on TXM-capable devices.\r\n\r\n### Engine\r\nUpdated Gecko to [162.0](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_162_0_RELEASE) (released Dec 8, 2026).\n\nUpstream release: https://github.com/minh-ton/reynard-browser/releases/tag/0.25.0",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard.ipa",
+          "size": 111142431,
+          "minOSVersion": "13.0"
+        },
         {
           "version": "0.24.3",
           "buildVersion": "7c091b9",
@@ -1025,6 +1061,15 @@
       "bundleIdentifier": "com.example.kazumi",
       "versions": [
         {
+          "version": "2.5.0",
+          "buildVersion": "20500",
+          "date": "2026-12-13",
+          "localizedDescription": "- 现在追番页优先显示个人评分 (#2928) (@mority398)\r\n- 现在 windows 便携版支持自动更新 (#2437 #2744 #2881) (@liaman-li)\r\n- 新增 brotli 与 zstd 压缩流支持 (@Predidit)\r\n- 修复 Linux 平台的托盘功能 (@Predidit)\r\n- 修复倍速播放时弹幕缺失或重复的问题 (@Predidit)\r\n- 修复 Linux 平台部分视频源解析超时的问题 (@Predidit)\r\n- 修复部分使用站内代理地址的视频源无法播放的问题 (@koolcandy)\n\nUpstream release: https://github.com/Predidit/Kazumi/releases/tag/2.5.0",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
+          "size": 30666036,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.4.8",
           "buildVersion": "20408",
           "date": "2026-12-06",
@@ -1237,6 +1282,15 @@
       "bundleIdentifier": "opensource.pikapika",
       "versions": [
         {
+          "version": "1.8.30",
+          "buildVersion": "53",
+          "date": "2026-12-07",
+          "localizedDescription": "<!--\r\n\r\n- Method 1：[Buy a cup of cappuccino / 买一杯卡布奇诺 / カプチーノを一杯買う / 카푸치노 한 잔 사기 / Comprar una taza de capuchino / Acheter une tasse de cappuccino](https://github.com/niuhuan/crops/releases/tag/v.0.0.1)\r\n\r\n-->\r\n\r\n如果进去是浏览器, 在当前页面找密码输入到地址栏回车\r\n\r\n更新内容: 增加了一些功能, 设置里找, 修复了patreon发电, 阅读器中的菜单变得丰富\r\n\r\n发电功能已经恢复,  订单有一小时到几天延迟 \r\n[用爱发电](https://github.com/niuhuan/crops/releases/tag/v.0.0.1) 限时活动, 填写推荐人, 双方多拿时长. \r\n\r\n若在软件里点了“网络加速”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\n\r\n\r\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author assumes no responsibility for any actions or consequences arising from your downloading, using, or distributing the source code or build artifacts of this project; any resulting legal disputes or liabilities shall be borne solely by you.\r\n\r\n作者不会在 GitHub 以外的任何渠道发布本软件的源代码或构建产物。本项目仅用于编程交流与学习之目的。请您遵守所在地适用的法律法规。对于您下载、使用、传播本项目源代码或构建产物所引发的任何行为与后果，作者不承担任何责任；由此产生的任何法律纠纷或责任均由您自行承担。\r\n\r\n作者は、GitHub 以外のいかなる手段でも本ソフトウェアのソースコードまたはビルド成果物を公開しません。本プロジェクトは、プログラミングに関する交流および学習目的のみに提供されます。居住地域で適用される法令を遵守してください。本プロジェクトのソースコードまたはビルド成果物のダウンロード、使用、配布等に起因する一切の行為および結果について、作者は責任を負いません。これにより生じたいかなる法的紛争または責任も、利用者ご自身が負担するものとします。\r\n\r\n작성자는 GitHub 이외의 어떠한 경로로도 본 소프트웨어의 소스 코드 및 빌드 산출물을 배포하지 않습니다. 본 프로젝트는 프로그래밍 교류 및 학습 목적에 한하여 제공됩니다. 거주 지역의 관련 법률 및 규정을 준수하시기 바랍니다. 본 프로젝트의 소스 코드 또는 빌드 산출물을 다운로드, 사용, 배포하는 행위로 인해 발생하는 모든 행위 및 결과에 대해 작성자는 어떠한 책임도 지지 않으며, 이로 인해 발생하는 모든 법적 분쟁 및 책임은 전적으로 사용자 본인에게 있습니다.\r\n\r\nEl autor no publicará el código fuente ni los artefactos de compilación de este software por ningún canal distinto de GitHub. Este proyecto se proporciona únicamente con fines de comunicación y aprendizaje de programación. Cumpla las leyes y normativas aplicables en su jurisdicción. El autor no asume responsabilidad alguna por las acciones o consecuencias derivadas de la descarga, uso o distribución del código fuente o de los artefactos de compilación de este proyecto; cualquier disputa o responsabilidad legal resultante será asumida exclusivamente por usted.\r\n\r\nL’auteur ne publiera pas le code source ni les artefacts de compilation de ce logiciel par un autre canal que GitHub. Ce projet est fourni uniquement à des fins d’échange et d’apprentissage en programmation. Veuillez respecter les lois et réglementations applicables dans votre juridiction. L’auteur décline toute responsabilité quant aux actes ou conséquences résultant du téléchargement, de l’utilisation ou de la diffusion du code source ou des artefacts de compilation de ce projet ; tout litige ou toute responsabilité juridique en découlant sera entièrement à votre charge.\r\n\r\n-----\r\n\r\npk://start\r\n\r\nPlease enter the above content into the application. / 请输入以上内容进入应用程序 / アプリケーションに入るには、上記の内容を入力してください。 / 애플리케이션에 들어가려면 위 내용을 입력하세요. / Para entrar en la aplicación, introduzca el contenido anterior. / Pour accéder à l’application, veuillez saisir le contenu ci-dessus.\r\n\r\n点击版本号7次注册\r\n\r\n-----\r\n\r\nSupport & contribute / 支持和发电 / 支援と応援 / 지원 및 후원 / Apoyar y contribuir / Soutenir et contribuer\r\n\r\n- Method 2：PATREON\r\n  - SETP 1:  [Join / 入会 / 入会する / 가입 / Unirse / Adhérer](https://www.patreon.com/checkout/niuhuan?rid=9701586)\r\n  - STEP 2: [Link / 绑定 / 連携 / 연결 / Vincular / Lier](https://6ib4vimleel7ljjuf3o6ovevmi0hsekc.lambda-url.us-west-2.on.aws/gen_login_url?scheme=pikapika)\r\n  - TIPS: (There may be up to a 1-hour delay. If it shows that you haven't contributed, refresh after a while. After that, it will renew automatically.) If the app cannot be opened automatically, please find the entry at the very bottom of the lightning icon section inside the app. If you have any issues, please open an issue in time. / （可能有最多1小时延迟，如果显示没有发电过一会儿要刷一下，之后就是自动续期了）。若无法自动打开APP，请到软件内闪电图标最下方寻找入口。有问题及时提出issue。 / （最大で1時間程度の遅延が\n\n…",
+          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.30/pikapika-v1.8.30-ios_nosign-flutter_3.38.4.ipa",
+          "size": 19320721,
+          "minOSVersion": "13.0"
+        },
+        {
           "version": "1.8.29",
           "buildVersion": "52",
           "date": "2026-12-07",
@@ -1421,6 +1475,15 @@
     {
       "bundleIdentifier": "com.readaware.app",
       "versions": [
+        {
+          "version": "0.7.0",
+          "buildVersion": "0.7.0",
+          "date": "2026-12-08",
+          "localizedDescription": "ReadAware 0.7.0 「Recalire」 opens a new series: more kinds of books on the shelf, a book's full information in your hands, and moving over from Calibre, Kindle, KOReader and Kobo.\n\n> **Plugin settings have moved.** Plugins no longer add their own entries to the Settings sidebar. Open Settings → Plugins and select a plugin: its settings are on its own page, along with its permissions.\n\n## New\n\n- **More formats.** Word (.docx), OpenDocument (.odt), RTF and Markdown files open as books, with headings, lists, tables, images, links and footnotes. RTF in GBK, Big5 and Shift_JIS reads correctly. CB7 and CBT comics open like CBR.\n- **Book information.** Every book carries its full metadata — publisher, series, identifiers, description and more — plus your own tags and star rating. Edit it in book details, or select several books and edit them together. Tags can be renamed, merged or removed.\n- **Covers by source.** Choose a book's cover from the file, a metadata provider or your own image, and go back to the automatic one at any time.\n- **Author sort name.** Ordering the shelf by author follows each author's sort name, read from the file and editable in book details.\n- **Open Library.** A built-in plugin that looks up a book's publisher, publication date, subjects, description, page count, rating and cover.\n- **Calibre Import.** A built-in plugin that brings a Calibre library over, with titles, authors, series, tags, ratings, publishers, identifiers, descriptions and covers. The Calibre folder is only read, never changed. (Desktop.)\n- **Import highlights and notes** from Kindle, KOReader and Kobo. Each one is placed in the book only where its passage can be found for certain, and keeps the time it was made.\n- **Look up, share and send to apps.** The selection menu offers what your system provides: Look Up in the system dictionary on macOS and iOS, Share, and on Android the installed dictionary and translator apps (#55).\n- **Faster dictionary.** A lookup streams in, the short meaning of the word in its passage first, then the senses, context and origin. Dictionary can use its own model, picked on its plugin page.\n- **The agent and your books.** Ask the agent to turn spoiler protection on or off for a book, or to read and edit a book's information, tags and rating.\n\n## Improved\n\n- **Plugins.** Each plugin opens its own page with its version, author, permissions, schedules and settings. One Install plugin entry asks for a zip or a folder. Plugins that offer model choices let you pick a model per plugin.\n- **Plugins in your language.** Built-in plugins are named and described in all eight app languages.\n- **Reading.** Page turns and layout are faster: the reader measures less on every turn and lays out paginated chapters from their own column breaks.\n- **Phones.** When the header runs out of room, the remaining destinations move into the More menu instead of scrolling out of sight.\n- **Opening books on macOS.** The import dialog opens without delay.\n- **Chinese.** The agent is called 伴读 (伴讀) throughout, and Chinese copy uses full-width punctuation.\n- **Update notice.** It no longer asks for a web search key after every update.\n\n## Fixed\n\n- PDF pages on older Android WebViews no longer show their text layer painted over the page (#59).\n- Google AI Studio (Gemini) keys work again for connection tests and chat.\n- A wide table in a zoomed book scrolls instead of misplacing its contents.\n- Lists in dialogs and the highlights & notes page scroll all the way to their edge.\n- Features that a platform cannot offer say so plainly instead of \"not ready yet\".\n- Asking the agent to tell you despite spoiler protection is a one-off, not a setting change.\n\n**Full Changelog**: https://github.com/ahpxex/read-aware/compare/v0.6.12...v0.7.0\n\n\nUpstream release: https://github.com/ahpxex/read-aware/releases/tag/v0.7.0",
+          "downloadURL": "https://github.com/ahpxex/read-aware/releases/download/v0.7.0/ReadAware-v0.7.0-ios-arm64.ipa",
+          "size": 16767671,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.6.12",
           "buildVersion": "0.6.12",
